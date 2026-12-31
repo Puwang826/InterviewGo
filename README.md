@@ -14,9 +14,9 @@
   <a href="#使用反馈">使用反馈</a>
 </p>
 
-[![InterviewGo 书桌，点击观看 70 秒产品演示](./docs/assets/desk.png)](./docs/assets/InterviewGo-R54.mp4)
+https://github.com/user-attachments/assets/849428cb-8018-40f7-9bb3-6d53b3ee89fe
 
-<p align="center"><a href="./docs/assets/InterviewGo-R54.mp4">▶ 观看 70 秒演示</a>　·　<span>R54</span>　·　<span>演示使用虚构资料和模拟回复</span></p>
+<p align="center">R54 · 70 秒演示 · 使用虚构资料和模拟回复 · <a href="https://github.com/Puwang826/InterviewGo/raw/refs/heads/main/docs/assets/InterviewGo-R54.mp4">下载 4K 原片</a></p>
 
 ## 为什么做 InterviewGo
 
