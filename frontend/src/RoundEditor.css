@@ -1,0 +1,70 @@
+.round-editor {
+  width:min(93vw, 600px); margin:auto; max-height:90svh; padding:clamp(14px,3vw,24px);
+  min-width:0; overflow:auto; overscroll-behavior:contain; scrollbar-gutter:stable;
+  border:1px solid var(--line); background:#fff; border-radius:16px; box-shadow:0 16px 64px #0b261927;
+  overflow-wrap:anywhere; color:#172b28;
+}
+.round-editor::backdrop { background:#122a2238; }
+.round-editor .re-schedule { display:grid; grid-template-columns:minmax(0,1.2fr) repeat(2,minmax(0,1fr)); gap:8px; }
+.round-editor .re-day { grid-column:1/-1; }
+.round-editor .re-day summary { display:inline-block; }
+.round-editor .re-footer { justify-content:flex-end; padding-top:4px; }
+.round-editor .re-footer button.quiet { margin-right:auto; }
+.round-editor .re-footer button.primary { padding-inline:22px; }
+.round-editor [hidden] { display:none }
+.round-editor :is(.re-heading,.re-actions,.re-window) { display:flex; gap:9px; flex-wrap:wrap; align-items:center }
+.round-editor .re-heading { justify-content:space-between; margin-bottom:18px; align-items:flex-start }
+.round-editor h2 { font-size:21px; line-height:1.45 }
+.round-editor .re-heading p { margin-top:4px }
+.round-editor :is(.re-heading > div,.re-stack,.re-inset,.re-columns) { min-width:0 }
+.round-editor .re-stack { display:grid; grid-template-columns:minmax(0,1fr); gap:15px }
+.round-editor :is(label,.re-inset,.re-columns) { display:grid; gap:6px; min-width:0 }
+.round-editor :is(label,.re-inset) { grid-template-columns:minmax(0,1fr) }
+.round-editor .re-columns { grid-template-columns:repeat(auto-fit,minmax(min(198px,100%),1fr)); gap:12px }
+.round-editor label { font-weight:600; font-size:14px }
+.round-editor select {
+  width:100%; min-width:0; padding:9px 10px; font:inherit; border:1px solid #d2ddd7;
+  border-radius:9px; background:white; color:inherit; text-overflow:ellipsis;
+}
+.round-editor :is(select,input,textarea) { font-weight:400; font-size:15px; max-width:100% }
+.round-editor p { font-size:14px; line-height:1.68 }
+.round-editor button { max-width:100%; min-width:0; white-space:normal; overflow-wrap:anywhere }
+.round-editor .re-inset { gap:10px; padding:16px; background:#f3f8f5; border-radius:13px }
+.round-editor dl { margin:0; display:grid; gap:6px; grid-template-columns:repeat(auto-fit,minmax(min(175px,100%),1fr)) }
+.round-editor dt { font-size:13px; color:var(--muted) }
+.round-editor dd { margin:0 }
+.round-editor details { min-width:0; font-size:14px }
+.round-editor details > * + * { margin-top:10px }
+.round-editor .re-original { white-space:pre-wrap; max-height:230px; overflow:auto; margin-block:10px }
+.round-editor .re-window { align-items:flex-end; flex-wrap:nowrap }
+.round-editor .re-window .re-columns { flex:1 }
+.round-editor .re-choice {
+  grid-template-columns:auto minmax(0,1fr); gap:12px; padding:13px;
+  border:1px solid var(--line); border-radius:12px; cursor:pointer;
+}
+.round-editor .re-choice:has(:checked) { background:#f2faf6; border-color:var(--green) }
+.round-editor .re-choice input { margin-top:3px }
+.round-editor small { display:block; font-size:13px; font-weight:400; margin-top:4px }
+.round-editor .re-risk { color:#8e451c; padding-bottom:6px }
+.round-editor > .notice { margin-top:12px }
+.open-desk .round-editor:not(:modal) {
+  position:static; width:min(100%,640px); max-width:none; max-height:none; padding:0;
+  border:none; border-radius:0; box-shadow:none; background:transparent; overflow:visible;
+}
+.open-desk .round-editor:not(:modal) .re-heading { margin-bottom:8px }
+.open-desk .round-editor:not(:modal) .re-stack { gap:9px }
+.open-desk .round-editor:not(:modal) label { gap:3px }
+.open-desk .round-editor:not(:modal) input:not([type=radio]) { padding-block:6px }
+.open-desk .round-editor:not(:modal) .re-day summary { padding-block:0 }
+@media (max-width:540px) {
+  .round-editor { scrollbar-gutter:auto; }
+  .round-editor .re-columns, .round-editor .re-schedule { grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; }
+  .round-editor .re-schedule > label:first-child { grid-column:1/-1; }
+  .round-editor .re-stack { gap:10px; }
+  .round-editor .re-window .re-columns { grid-template-columns:minmax(0,1fr); }
+  .round-editor .re-heading { margin-bottom:10px; }
+  .round-editor label, .round-editor input:not([type="radio"], [type="checkbox"]) { font-size:13px; }
+  .round-editor input:not([type="radio"], [type="checkbox"]) { padding-inline:6px; }
+  .round-editor .re-inset { padding:12px }
+  .round-editor :is(.re-actions) button { padding-inline:10px }
+}

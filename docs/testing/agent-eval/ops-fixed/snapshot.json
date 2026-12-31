@@ -1,0 +1,783 @@
+{
+  "id": "OPS-FIXED-01",
+  "version": "1.0",
+  "synthetic": true,
+  "as_of": "2026-09-18T21:00:00+08:00",
+  "profile": "0022_daily_memory",
+  "history": [],
+  "daily": {
+    "sources": [
+      {"id":"D01","at":"2026-07-02T21:30:00+08:00","revision":1,"text":"我大二在折页校园做编辑，当时最怕约采访。约到食堂师傅那一次，我连着三天都挑了他收摊的时候过去。","pending":false},
+      {"id":"D02","at":"2026-07-03T19:23:00+08:00","revision":1,"text":"今天下雨，地铁口卖伞的小摊怎么总能堵在扶梯口，我背个电脑差点没挤出去。","pending":false},
+      {"id":"D03","at":"2026-07-04T10:15:00+08:00","revision":1,"text":"我之前用 Excel 给学生会排过班，筛掉和课程冲突的时段，再手动检查有没有人一天连着值两班。","pending":false},
+      {"id":"D04","at":"2026-07-04T16:40:00+08:00","revision":1,"text":"学生会迎新那天排班一共两轮，换班是学姐最后拍板，我就是把空档标出来。","pending":false},
+      {"id":"D05","at":"2026-07-06T22:01:00+08:00","revision":1,"text":"明年要是再做迎新我会把志愿者也当成用户，给他们做张轮岗路线图。","pending":false},
+      {"id":"D06","at":"2026-07-07T13:10:00+08:00","revision":1,"text":"今天在灯巷碰到有人从停车楼绕进教室，绕了好久。我带她走了一次正门，保安说晚上正门也不一定开。","pending":false},
+      {"id":"D07","at":"2026-07-08T21:40:00+08:00","revision":1,"text":"四刻果研那份实习是朋友转的招聘帖，我先投了品牌岗，聊完才调去做试饮支持，没做过日常投流。","pending":false},
+      {"id":"D08","at":"2026-07-08T22:41:00+08:00","revision":1,"text":"那份试饮登记表我当时好像只删了两列。四刻收尾要核对发券批次，这一块是我做的。","pending":false},
+      {"id":"D09","at":"2026-07-10T13:50:00+08:00","revision":1,"text":"地铁坐反了一站，离开会还有十分钟。先别给我长篇建议，晚上再看。","pending":false},
+      {"id":"D10","at":"2026-07-11T09:30:00+08:00","revision":1,"text":"我整理了折页校园以前的选题表，最常被收藏的是校车时刻那篇，那篇是室友写的，我只帮她画过箭头。","pending":false},
+      {"id":"D11","at":"2026-07-12T21:06:00+08:00","revision":1,"text":"我在校报给卖场兼职的同学做过一次采访，听她讲关店以后还要盘货。她是自己管了一排货架，每天晚上要和老员工对货号。","pending":false},
+      {"id":"D13","at":"2026-07-13T12:13:00+08:00","revision":1,"text":"平时给我面试建议别一开始就扔四个英文缩写，先让我听懂一句人话。","pending":false},
+      {"id":"D12","at":"2026-07-13T22:05:00+08:00","revision":1,"text":"今天拿旧书去社区换书，盖章就能换，周末可能还要去给室友捎两本。","pending":false},
+      {"id":"D15","at":"2026-07-15T17:55:00+08:00","revision":1,"text":"四刻的试饮券是凭码核销。有个店员习惯先发小杯，攒几张再一次扫，我跟她核过导出时间和实际领杯时间会有差。","pending":false},
+      {"id":"D14","at":"2026-07-15T20:56:00+08:00","revision":1,"text":"折页那篇夜自习地图是我自己跑的，整理的时候给每个点加了插座、关门时间和晚上能走的门。","pending":false},
+      {"id":"D16","at":"2026-07-17T13:02:00+08:00","revision":1,"text":"灯巷体验课的排课归教务伙伴，门店能提时间，最后按老师的档期来。我只帮忙发过一次周五的改期通知。","pending":false},
+      {"id":"D17","at":"2026-07-17T21:10:00+08:00","revision":1,"text":"我讲四刻会弄混两件事，领券和验券是两个动作。说得太快就讲成来的人里面有六成买了。","pending":false},
+      {"id":"D18","at":"2026-07-19T17:01:00+08:00","revision":1,"text":"如果以后管社群，我想试下报名时让大家自己选开课前多久收提醒。还没找地方试。","pending":false},
+      {"id":"D20","at":"2026-07-20T18:35:00+08:00","revision":1,"text":"桥边食堂商业策划赛我们整组收了 31 份能用的访谈，晚餐 14 份，午餐 17 份。","pending":false},
+      {"id":"D19","at":"2026-07-20T20:20:00+08:00","revision":1,"text":"桥边食堂那次我们在出口问人几点下课。我负责晚餐，午饭那一组的记录是队友整理的。","pending":false},
+      {"id":"D21","at":"2026-07-22T12:05:00+08:00","revision":1,"text":"补一句，我说的十四份晚餐访谈是我在桥边做的，不是说我访到了十四个愿意买盲盒的人。","pending":false},
+      {"id":"D22","at":"2026-07-23T22:50:00+08:00","revision":1,"text":"今天只想看看楼下那家面包店还有没有打烊折扣，和我那个比赛没关系。","pending":false},
+      {"id":"D23","at":"2026-07-24T16:50:00+08:00","revision":1,"text":"折页校园的老师要我整理实习证明，我没有运营那个号的后台权限，只能找以前的责编导数。","pending":false},
+      {"id":"D24","at":"2026-07-24T20:42:00+08:00","revision":1,"text":"我写的公众号推送一共十二篇。我在折页校园跟过两次线下采访。","pending":false},
+      {"id":"D25","at":"2026-07-26T10:10:00+08:00","revision":1,"text":"对过署名了，折页校园我独立写的只有九篇，另外三篇我帮别人改过排版。上次把这几篇也算进自己写的了。","pending":false},
+      {"id":"D26","at":"2026-07-27T22:20:00+08:00","revision":1,"text":"实习每周要留一晚在体验课的场地，我做的是用户引导，不是老师。碰到迟到的我带他们从侧边进去。","pending":false},
+      {"id":"D27","at":"2026-07-28T12:02:00+08:00","revision":1,"text":"我去外地没有什么限制，管培的长期派驻应该都可以。","pending":false},
+      {"id":"D28","at":"2026-07-28T19:08:00+08:00","revision":1,"text":"我室友拿了跨省轮岗的实习，早晚班来回倒她觉得没事，她本来就是想出去看看。","pending":false},
+      {"id":"D30","at":"2026-07-30T18:34:00+08:00","revision":1,"text":"这边店员给奶茶封口那个声音我听了一天，回宿舍还觉得手机在响。","pending":false},
+      {"id":"D29","at":"2026-07-30T20:15:00+08:00","revision":1,"text":"我之前真在门店里从开门待到关门过一次，是四刻新品试饮日，我负责拿打印好的贴纸和备用杯，没碰收银台。","pending":false},
+      {"id":"D31","at":"2026-08-01T11:59:00+08:00","revision":1,"text":"开场短信的模板是总部给的，我们这一批人都看过。我在灯巷做过用户回访，没资格拍板什么时候群发。","pending":false},
+      {"id":"D32","at":"2026-08-02T15:30:00+08:00","revision":1,"text":"我们院里有个读书会，我给换书书单做过一个索引，按书名首字找得到原主人。和校外旧书市集是两批人。","pending":false},
+      {"id":"D33","at":"2026-08-02T20:00:00+08:00","revision":1,"text":"我想做个交换活动防丢的方案，书的正反面各拍张照。只写在个人备忘录里，没有人试过。","pending":false},
+      {"id":"D34","at":"2026-08-04T18:40:00+08:00","revision":1,"text":"四刻那张表我翻出来了，原来十列，后来真的只留了三列。之前我记成删了两列了。","pending":false},
+      {"id":"D36","at":"2026-08-04T19:00:00+08:00","revision":1,"text":"灯巷说新学员要看七日内有没有约第二节，带教每周会拉一遍复约名单，我没拿到过那张表。","pending":false},
+      {"id":"D35","at":"2026-08-05T12:30:00+08:00","revision":1,"text":"折页公众号有个栏目叫下班以后，当时访谈的是毕业校友，和我现在实习的体验课不是同一个团队。","pending":false},
+      {"id":"D37","at":"2026-08-06T19:35:00+08:00","revision":1,"text":"我把试饮反馈里说泡沫太多的单独归了一栏，发给产品同事后就回学校了，不知道有没有改配方。","pending":false},
+      {"id":"D39","at":"2026-08-07T20:10:00+08:00","revision":1,"text":"今天去商场做会员，拿了一张试饮券发现要周一才能用。这张不是四刻的，是楼下那家咖啡。","pending":false},
+      {"id":"D38","at":"2026-08-08T17:30:00+08:00","revision":1,"text":"我说到实习贡献常常只剩一句我负责沟通，想给自己找一个对方一开始不乐意的例子。","pending":false},
+      {"id":"D40","at":"2026-08-09T22:15:00+08:00","revision":1,"text":"桥边食堂的报名系统写的是我做队长，答辩那天轮到负责财务的同学讲成本，因为表一直是她算的。","pending":false},
+      {"id":"D41","at":"2026-08-11T12:48:00+08:00","revision":1,"text":"夜校那家陶艺教室把门牌藏在花盆后面，我付费上课差点找不到，拍了个短视频给同学看。","pending":false},
+      {"id":"D43","at":"2026-08-11T19:12:00+08:00","revision":1,"text":"我把四刻果研试饮那天收到的纸质意见卡按口味分箱。有两张背面写了手机号，交给带教单独收走了。","pending":false},
+      {"id":"D42","at":"2026-08-12T22:40:00+08:00","revision":1,"text":"求职方向先考虑用户运营，也想看看线下门店怎么做，纯陌生电话销售先不投。","pending":false},
+      {"id":"D44","at":"2026-08-13T18:31:00+08:00","revision":1,"text":"实习期间写过一次灯巷交接清单，列到课程、场地和通知三块。清单是给下一位实习生的。","pending":false},
+      {"id":"D45","at":"2026-08-15T16:16:00+08:00","revision":1,"text":"我复查了体验课的两期到场数据，门店换过一部分，不能直接算新版短信的净效果。","pending":false},
+      {"id":"D46","at":"2026-08-16T10:50:00+08:00","revision":1,"text":"管培那种情境题我一紧张就会说开会培训。要是一个老店员没时间，我还真不知道怎么请他停下来听我讲。","pending":false},
+      {"id":"D47","at":"2026-08-16T21:07:00+08:00","revision":1,"text":"排队买了两张旧书市集门票，只有一张能退，室友又来不了。","pending":false},
+      {"id":"D48","at":"2026-08-18T20:30:00+08:00","revision":1,"text":"学生会那次迎新指路的照片是我用手机拍的，没做校内导航小程序。那是隔壁学院设计比赛的作品。","pending":false},
+      {"id":"D50","at":"2026-08-19T21:44:00+08:00","revision":1,"text":"当年折页校园第一次见指导老师，他让我把一个没核实的开馆时间撤下来，我后来出门会多拍一张门口的告示。","pending":false},
+      {"id":"D49","at":"2026-08-19T21:50:00+08:00","revision":1,"text":"报名活动后我最受不了群里全是广告。自己进过灯巷的体验群看提醒，群是班主任在管。","pending":false},
+      {"id":"D51","at":"2026-08-21T12:31:00+08:00","revision":1,"text":"灯巷的报名名单按期次算，同一人来两期会在两张表里，别拿两期名单加起来说覆盖了那么多不同用户。","pending":false},
+      {"id":"D52","at":"2026-08-21T18:40:00+08:00","revision":1,"text":"体验课回访时有人说没来是临时要加班，不是每个爽约的人都没找到门。","pending":false},
+      {"id":"D55","at":"2026-08-23T20:50:00+08:00","revision":1,"text":"我做 Excel 的时候会拿领券码查重复行，重复的先标色找店员核实。把人名相同的直接删掉这种我没干过。","pending":false},
+      {"id":"D53","at":"2026-08-23T21:20:00+08:00","revision":1,"text":"我给那个没去成的旧书市集写了退款留言。先记一下，过两天查。","pending":false},
+      {"id":"D54","at":"2026-08-24T10:16:00+08:00","revision":1,"text":"这两个月实习里学会了把吐槽拆成能定位的事，比如用户说位置偏，我会接着问是离站远、楼难找还是门难进。","pending":false},
+      {"id":"D56","at":"2026-08-26T21:47:00+08:00","revision":1,"text":"折页那篇夜自习地图的店名是按地点排的，有个书店只借座位不借书，经常有人看成图书馆。","pending":false},
+      {"id":"D57","at":"2026-08-27T14:30:00+08:00","revision":1,"text":"我朋友在隔壁项目把复约从五成做到了六成。我帮她模拟了一次面试，那是她的数字。","pending":false},
+      {"id":"D58","at":"2026-08-27T20:15:00+08:00","revision":1,"text":"周末一个人约了节皮具课，付钱以后才发现地址写的是商场办公室，不是教室。","pending":false},
+      {"id":"D60","at":"2026-08-29T11:31:00+08:00","revision":1,"text":"有空想找个粉丝一起去体验一次，回来写两个人视角的路线。现在只想了标题。","pending":false},
+      {"id":"D59","at":"2026-08-29T21:40:00+08:00","revision":1,"text":"第一次发一人份夜课，是我自己买课体验的，写到怎么坐车、是不是要自带围裙，想留给同样一个人去的人看。","pending":false},
+      {"id":"D61","at":"2026-08-31T18:08:00+08:00","revision":1,"text":"今天把灯巷工牌交了。带教说入场那份回访表以后可以讲，客户的原话和名单就别往外带。","pending":false},
+      {"id":"E01","at":"2026-09-01T09:15:00+08:00","revision":1,"text":"我叫林予安，明年市场营销本科毕业。先投用户运营、活动运营，也试几家能下门店的管培。每次一说项目，我就开始报数，自己都觉得像在念周报。","pending":false},
+      {"id":"E03","at":"2026-09-01T11:07:00+08:00","revision":1,"text":"大一在院里宣传部打过下手。迎新那次两栋楼都写着一楼报到，我带一个新生来回跑了两趟，后来蹲在路口拍了转弯的照片，拿给学姐加到推送里。那是 23 年 9 月。","pending":false},
+      {"id":"E04","at":"2026-09-01T11:13:00+08:00","revision":1,"text":"做折页的时候我写过一篇夜自习地图，跑了六个地方。有同学说图书馆那个门晚上不开，我第二天去问了保安才敢改图。现在想想我挺喜欢跑现场。","pending":false},
+      {"id":"D62","at":"2026-09-01T20:12:00+08:00","revision":1,"text":"我拿一张简历讲了三分钟，还没讲到为什么选运营。想先练怎么从一个小故事切到自我介绍。","pending":false},
+      {"id":"D64","at":"2026-09-02T21:40:00+08:00","revision":1,"text":"今天借了本画册，图书馆说要还到总台，不要塞换书架，和上学期又不一样。","pending":false},
+      {"id":"D63","at":"2026-09-02T22:10:00+08:00","revision":1,"text":"栖湾那份是我自己投的，没走内推，当时招聘页上岗位有活动运营和内容运营两个。我只提交了活动运营。","pending":false},
+      {"id":"E07","at":"2026-09-03T20:10:00+08:00","revision":1,"text":"我一直觉得 25 年 4 月那次纸舟换书不够写进简历。当时我是临时补位的志愿者。快下雨了，负责摊位的学长想所有人先登记再拿书，排队的人把隔壁摊的口都堵住了。我提议还书的先收，挑书的慢慢登记，他说丢了算谁的。","pending":false},
+      {"id":"E08","at":"2026-09-03T20:12:00+08:00","revision":1,"text":"我没敢直接改，就说借最边上一张桌子试十分钟，我给还书的人和书各贴同号纸条，结束先和他对一遍。学长看第一拨都对得上，才让另外两张桌也照做。我们没掐表，别问我快了几成。","pending":false},
+      {"id":"E09","at":"2026-09-04T18:41:00+08:00","revision":1,"text":"去年 11 月的策划赛我倒是挂了组长，大家分着写。我做了 14 份晚餐访谈，提了打烊前半小时卖便当盲盒，进了校赛决赛。没有食堂接手，后来也没试卖。","pending":false},
+      {"id":"E10","at":"2026-09-04T19:00:00+08:00","revision":1,"text":"四刻果研试饮那次门店说上班太忙，不想再填一张表。我把要填的十列砍到领券码、门店、核销时间三列，跟两位店员走了一次，后面他们愿意交了。券是谁发给谁的，品牌那边有系统。我没负责投放。","pending":false},
+      {"id":"D65","at":"2026-09-04T22:00:00+08:00","revision":1,"text":"比赛报名表要填负责人，桥边那次是我。成本和保鲜时长我都没有算过，财务同学只算了估价。","pending":false},
+      {"id":"D66","at":"2026-09-05T11:35:00+08:00","revision":1,"text":"如果面试官让我介绍自己，我希望开头短一点，特别是校招群面，别先说我的家乡。","pending":false},
+      {"id":"D67","at":"2026-09-06T18:10:00+08:00","revision":1,"text":"实习离职那周我把灯巷的课后回访和开课前没来的原因分成了两个工作表，带教怕大家混在一起统计。","pending":false},
+      {"id":"D68","at":"2026-09-07T19:20:00+08:00","revision":1,"text":"新简历我删掉了主导两个字。灯巷给用户打回访、把找不到楼门的问题标出来是我做的。灯巷改通知的是门店同事。","pending":false},
+      {"id":"D69","at":"2026-09-08T20:35:00+08:00","revision":1,"text":"我在四刻是跟两位店员一起试填的，现在只能确认人数，没记在几家店。新简历上那句两家门店写得太死了。","pending":false},
+      {"id":"D70","at":"2026-09-09T18:04:00+08:00","revision":1,"text":"果研收尾那次看的是券，品牌当时不让门店记顾客姓名，所以我只有码，没有人的清单。","pending":false},
+      {"id":"E22","at":"2026-09-09T20:30:00+08:00","revision":1,"text":"从 8 月底开始，自己做了个叫一人份夜课的账号，就写一个人下班后可以去哪。现在发了 6 篇。最多收藏的那篇也在讲怎么找教室，这个跟灯巷没合作，纯粹我自己去上的课。","pending":false},
+      {"id":"D71","at":"2026-09-10T11:34:00+08:00","revision":1,"text":"今天和室友聊管培都聊饿了。去不去外地还要再想一下，晚上先改投递表。","pending":false},
+      {"id":"E23","at":"2026-09-10T12:20:00+08:00","revision":1,"text":"我愿意在门店从理货学起，早晚班也能接受。省内几家店轮着去可以。跨省长期派驻我还没想好，别先替我说可以。","pending":false},
+      {"id":"D72","at":"2026-09-11T13:58:00+08:00","revision":1,"text":"四刻和那家果茶店都做过试饮，我在果茶店是路过的人，不是工作人员。我的表只有四刻在用。","pending":false},
+      {"id":"D73","at":"2026-09-12T18:02:00+08:00","revision":1,"text":"面试完我觉得得先听清问题。有时候我开口讲到第三句话还在解释项目背景，别人等得着急。","pending":false},
+      {"id":"D74","at":"2026-09-13T14:50:00+08:00","revision":1,"text":"寝室模拟管培群面，朋友扮老员工，一上来就问流程改了谁给她补工时。我们当时笑场了，没演完。","pending":false},
+      {"id":"D75","at":"2026-09-14T13:05:00+08:00","revision":1,"text":"我在浮桥的线上宣讲会问了七日复约怎么算，主持人说等面试聊，没有给数据。","pending":false},
+      {"id":"D76","at":"2026-09-14T21:21:00+08:00","revision":1,"text":"要是有机会在门店轮岗，我可能先跟一次晚班看大家什么时候最忙，再决定什么事能往前挪。","pending":false},
+      {"id":"E32","at":"2026-09-15T13:00:00+08:00","revision":1,"text":"周末想更新一下夜课账号，上次发带路线的图大家收藏得比较多。粉丝还没破百，不打算拿它当增长案例。","pending":false},
+      {"id":"D77","at":"2026-09-15T14:40:00+08:00","revision":1,"text":"这周收到的两场安排我先照原样记了，浮桥周六上午，弧灯下午。周五再看看有没有邮件改动。","pending":false},
+      {"id":"D78","at":"2026-09-15T20:35:00+08:00","revision":1,"text":"一人份夜课路线图是自己的号，我不想接探店。下个月门店邀请我去做两场付费体验分享，我已经接了。","pending":false},
+      {"id":"D79","at":"2026-09-16T12:00:00+08:00","revision":1,"text":"昨天说体验分享那个事我搞错了，邀请发给的是一起上课的同学。我没接过付费合作，账号还是自己在写。","pending":false},
+      {"id":"D80","at":"2026-09-16T18:15:00+08:00","revision":1,"text":"我又看了下弧灯招人的两个岗位，一个在总部排内容，一个需要在店里轮岗，准备的时候别把它们混在一起。","pending":false},
+      {"id":"D81","at":"2026-09-17T12:15:00+08:00","revision":1,"text":"学校志愿者群里又在征集换书摊的同学，学长说这次打算用二维码，和我们那回的纸条不一样。","pending":false},
+      {"id":"D82","at":"2026-09-17T18:40:00+08:00","revision":1,"text":"纸舟换书当时我给人和书贴的是同一个号，学长同意之前我们先在边上的桌子试过。那会儿我是临时补位的，没管别的摊。","pending":false},
+      {"id":"D83","at":"2026-09-17T22:07:00+08:00","revision":1,"text":"以前帮我同学改过一篇管培自我介绍，里面说她带了十几个人。我自己只有比赛时当过组长，没带过门店班组。","pending":false},
+      {"id":"D84","at":"2026-09-18T12:50:00+08:00","revision":1,"text":"我在四刻做过一次店员培训，印象里好像是我站前面给大家讲的。","pending":false},
+      {"id":"E34","at":"2026-09-18T20:30:00+08:00","revision":1,"text":"刚练了好几遍自我介绍，感觉又把策划赛说成真卖了便当。明天我想挑一个细节讲，别再讲一堆虚的。","pending":false},
+      {"id":"D85","at":"2026-09-18T20:48:00+08:00","revision":1,"text":"刚翻了照片，四刻那次店员培训不是我讲的，我站在投影旁边发试饮卡，是带教在台上。","pending":true}
+    ],
+    "notes": [
+      {"id":"D01.1","source":"D01","revision":1,"start":0,"end":47,"kind":"personal","status":"active"},
+      {"id":"D03.1","source":"D03","revision":1,"start":0,"end":47,"kind":"personal","status":"active"},
+      {"id":"D04.1","source":"D04","revision":1,"start":0,"end":34,"kind":"team","status":"active"},
+      {"id":"D05.1","source":"D05","revision":1,"start":0,"end":31,"kind":"idea","status":"active"},
+      {"id":"D06.1","source":"D06","revision":1,"start":0,"end":46,"kind":"personal","status":"active"},
+      {"id":"D07.1","source":"D07","revision":1,"start":0,"end":44,"kind":"personal","status":"active"},
+      {"id":"D08.1","source":"D08","revision":1,"start":0,"end":18,"kind":"personal","status":"retired"},
+      {"id":"D08.2","source":"D08","revision":1,"start":18,"end":38,"kind":"personal","status":"active"},
+      {"id":"D10.1","source":"D10","revision":1,"start":0,"end":46,"kind":"personal","status":"active"},
+      {"id":"D11.1","source":"D11","revision":1,"start":0,"end":31,"kind":"personal","status":"active"},
+      {"id":"D11.2","source":"D11","revision":1,"start":31,"end":55,"kind":"team","status":"active"},
+      {"id":"D13.1","source":"D13","revision":1,"start":0,"end":31,"kind":"preference","status":"active"},
+      {"id":"D12.1","source":"D12","revision":1,"start":0,"end":31,"kind":"episode","status":"active"},
+      {"id":"D15.1","source":"D15","revision":1,"start":0,"end":51,"kind":"personal","status":"active"},
+      {"id":"D14.1","source":"D14","revision":1,"start":0,"end":42,"kind":"personal","status":"active"},
+      {"id":"D16.1","source":"D16","revision":1,"start":0,"end":31,"kind":"team","status":"active"},
+      {"id":"D16.2","source":"D16","revision":1,"start":31,"end":47,"kind":"personal","status":"active"},
+      {"id":"D17.1","source":"D17","revision":1,"start":0,"end":40,"kind":"difficulty","status":"active"},
+      {"id":"D18.1","source":"D18","revision":1,"start":0,"end":37,"kind":"idea","status":"active"},
+      {"id":"D20.1","source":"D20","revision":1,"start":0,"end":42,"kind":"team","status":"active"},
+      {"id":"D19.1","source":"D19","revision":1,"start":0,"end":39,"kind":"personal","status":"active"},
+      {"id":"D21.1","source":"D21","revision":1,"start":0,"end":40,"kind":"personal","status":"active"},
+      {"id":"D23.1","source":"D23","revision":1,"start":0,"end":41,"kind":"personal","status":"active"},
+      {"id":"D24.1","source":"D24","revision":1,"start":0,"end":14,"kind":"personal","status":"retired"},
+      {"id":"D24.2","source":"D24","revision":1,"start":14,"end":29,"kind":"personal","status":"active"},
+      {"id":"D25.1","source":"D25","revision":1,"start":0,"end":48,"kind":"personal","status":"active"},
+      {"id":"D26.1","source":"D26","revision":1,"start":0,"end":45,"kind":"personal","status":"active"},
+      {"id":"D27.1","source":"D27","revision":1,"start":0,"end":24,"kind":"preference","status":"retired"},
+      {"id":"D28.1","source":"D28","revision":1,"start":0,"end":36,"kind":"team","status":"active"},
+      {"id":"D29.1","source":"D29","revision":1,"start":0,"end":49,"kind":"personal","status":"active"},
+      {"id":"D31.1","source":"D31","revision":1,"start":0,"end":46,"kind":"personal","status":"active"},
+      {"id":"D32.1","source":"D32","revision":1,"start":0,"end":47,"kind":"personal","status":"active"},
+      {"id":"D33.1","source":"D33","revision":1,"start":0,"end":40,"kind":"idea","status":"active"},
+      {"id":"D34.1","source":"D34","revision":1,"start":0,"end":37,"kind":"personal","status":"active"},
+      {"id":"D36.1","source":"D36","revision":1,"start":0,"end":41,"kind":"team","status":"active"},
+      {"id":"D35.1","source":"D35","revision":1,"start":0,"end":44,"kind":"personal","status":"active"},
+      {"id":"D37.1","source":"D37","revision":1,"start":0,"end":43,"kind":"personal","status":"active"},
+      {"id":"D39.1","source":"D39","revision":1,"start":0,"end":41,"kind":"episode","status":"active"},
+      {"id":"D38.1","source":"D38","revision":1,"start":0,"end":38,"kind":"difficulty","status":"active"},
+      {"id":"D40.1","source":"D40","revision":1,"start":0,"end":44,"kind":"personal","status":"active"},
+      {"id":"D41.1","source":"D41","revision":1,"start":0,"end":40,"kind":"personal","status":"active"},
+      {"id":"D43.1","source":"D43","revision":1,"start":0,"end":45,"kind":"personal","status":"active"},
+      {"id":"D42.1","source":"D42","revision":1,"start":0,"end":35,"kind":"preference","status":"active"},
+      {"id":"D44.1","source":"D44","revision":1,"start":0,"end":40,"kind":"personal","status":"active"},
+      {"id":"D45.1","source":"D45","revision":1,"start":0,"end":37,"kind":"personal","status":"active"},
+      {"id":"D46.1","source":"D46","revision":1,"start":0,"end":47,"kind":"difficulty","status":"active"},
+      {"id":"D47.1","source":"D47","revision":1,"start":0,"end":27,"kind":"episode","status":"active"},
+      {"id":"D48.1","source":"D48","revision":1,"start":0,"end":44,"kind":"personal","status":"active"},
+      {"id":"D50.1","source":"D50","revision":1,"start":0,"end":49,"kind":"personal","status":"active"},
+      {"id":"D49.1","source":"D49","revision":1,"start":0,"end":39,"kind":"personal","status":"active"},
+      {"id":"D51.1","source":"D51","revision":1,"start":0,"end":46,"kind":"team","status":"active"},
+      {"id":"D52.1","source":"D52","revision":1,"start":0,"end":32,"kind":"personal","status":"active"},
+      {"id":"D55.1","source":"D55","revision":1,"start":0,"end":51,"kind":"personal","status":"active"},
+      {"id":"D54.1","source":"D54","revision":1,"start":0,"end":49,"kind":"personal","status":"active"},
+      {"id":"D56.1","source":"D56","revision":1,"start":0,"end":41,"kind":"personal","status":"active"},
+      {"id":"D57.1","source":"D57","revision":1,"start":0,"end":38,"kind":"team","status":"active"},
+      {"id":"D58.1","source":"D58","revision":1,"start":0,"end":35,"kind":"episode","status":"active"},
+      {"id":"D60.1","source":"D60","revision":1,"start":0,"end":35,"kind":"idea","status":"active"},
+      {"id":"D59.1","source":"D59","revision":1,"start":0,"end":49,"kind":"personal","status":"active"},
+      {"id":"D61.1","source":"D61","revision":1,"start":0,"end":40,"kind":"personal","status":"active"},
+      {"id":"E01.1","source":"E01","revision":1,"start":0,"end":41,"kind":"personal","status":"active"},
+      {"id":"E01.2","source":"E01","revision":1,"start":41,"end":66,"kind":"difficulty","status":"active"},
+      {"id":"E03.1","source":"E03","revision":1,"start":0,"end":77,"kind":"personal","status":"active"},
+      {"id":"E04.1","source":"E04","revision":1,"start":0,"end":53,"kind":"personal","status":"active"},
+      {"id":"E04.2","source":"E04","revision":1,"start":53,"end":65,"kind":"preference","status":"active"},
+      {"id":"D62.1","source":"D62","revision":1,"start":0,"end":41,"kind":"difficulty","status":"active"},
+      {"id":"D64.1","source":"D64","revision":1,"start":0,"end":34,"kind":"episode","status":"active"},
+      {"id":"D63.1","source":"D63","revision":1,"start":0,"end":37,"kind":"personal","status":"active"},
+      {"id":"D63.2","source":"D63","revision":1,"start":37,"end":47,"kind":"personal","status":"active"},
+      {"id":"E07.1","source":"E07","revision":1,"start":0,"end":103,"kind":"personal","status":"active"},
+      {"id":"E08.1","source":"E08","revision":1,"start":0,"end":82,"kind":"personal","status":"active"},
+      {"id":"E09.1","source":"E09","revision":1,"start":0,"end":52,"kind":"personal","status":"active"},
+      {"id":"E09.2","source":"E09","revision":1,"start":52,"end":73,"kind":"team","status":"active"},
+      {"id":"E10.1","source":"E10","revision":1,"start":0,"end":66,"kind":"personal","status":"active"},
+      {"id":"E10.2","source":"E10","revision":1,"start":66,"end":82,"kind":"team","status":"active"},
+      {"id":"E10.3","source":"E10","revision":1,"start":82,"end":89,"kind":"personal","status":"active"},
+      {"id":"D65.1","source":"D65","revision":1,"start":0,"end":42,"kind":"personal","status":"active"},
+      {"id":"D66.1","source":"D66","revision":1,"start":0,"end":37,"kind":"preference","status":"active"},
+      {"id":"D67.1","source":"D67","revision":1,"start":0,"end":45,"kind":"personal","status":"active"},
+      {"id":"D68.1","source":"D68","revision":1,"start":0,"end":39,"kind":"personal","status":"active"},
+      {"id":"D68.2","source":"D68","revision":1,"start":39,"end":51,"kind":"team","status":"active"},
+      {"id":"D69.1","source":"D69","revision":1,"start":0,"end":48,"kind":"personal","status":"active"},
+      {"id":"D70.1","source":"D70","revision":1,"start":0,"end":39,"kind":"team","status":"active"},
+      {"id":"E22.1","source":"E22","revision":1,"start":0,"end":81,"kind":"personal","status":"active"},
+      {"id":"E23.1","source":"E23","revision":1,"start":0,"end":31,"kind":"preference","status":"active"},
+      {"id":"E23.2","source":"E23","revision":1,"start":31,"end":51,"kind":"preference","status":"active"},
+      {"id":"D72.1","source":"D72","revision":1,"start":0,"end":42,"kind":"personal","status":"active"},
+      {"id":"D73.1","source":"D73","revision":1,"start":0,"end":41,"kind":"difficulty","status":"active"},
+      {"id":"D74.1","source":"D74","revision":1,"start":0,"end":44,"kind":"episode","status":"active"},
+      {"id":"D75.1","source":"D75","revision":1,"start":0,"end":35,"kind":"personal","status":"active"},
+      {"id":"D76.1","source":"D76","revision":1,"start":0,"end":41,"kind":"idea","status":"active"},
+      {"id":"E32.1","source":"E32","revision":1,"start":0,"end":29,"kind":"idea","status":"active"},
+      {"id":"E32.2","source":"E32","revision":1,"start":29,"end":47,"kind":"personal","status":"active"},
+      {"id":"D77.1","source":"D77","revision":1,"start":0,"end":42,"kind":"episode","status":"active"},
+      {"id":"D78.1","source":"D78","revision":1,"start":0,"end":21,"kind":"personal","status":"active"},
+      {"id":"D78.2","source":"D78","revision":1,"start":21,"end":46,"kind":"personal","status":"retired"},
+      {"id":"D79.1","source":"D79","revision":1,"start":0,"end":47,"kind":"personal","status":"active"},
+      {"id":"D80.1","source":"D80","revision":1,"start":0,"end":48,"kind":"personal","status":"active"},
+      {"id":"D81.1","source":"D81","revision":1,"start":0,"end":42,"kind":"episode","status":"active"},
+      {"id":"D82.1","source":"D82","revision":1,"start":0,"end":54,"kind":"personal","status":"active"},
+      {"id":"D83.1","source":"D83","revision":1,"start":0,"end":28,"kind":"personal","status":"active"},
+      {"id":"D83.2","source":"D83","revision":1,"start":28,"end":49,"kind":"personal","status":"active"},
+      {"id":"D84.1","source":"D84","revision":1,"start":0,"end":29,"kind":"personal","status":"active"},
+      {"id":"E34.1","source":"E34","revision":1,"start":0,"end":26,"kind":"difficulty","status":"active"}
+    ],
+    "prior": [
+      {
+        "id": "I01",
+        "revision": 1,
+        "level": "topic",
+        "text": "四刻的登记表改过，列数以她翻出的原表为准。",
+        "refs": [
+          "D34.1",
+          "E10.1"
+        ]
+      },
+      {
+        "id": "I02",
+        "revision": 1,
+        "level": "topic",
+        "text": "在换书现场，她试过先让担心风险的同伴核对一小批。",
+        "refs": [
+          "E07.1",
+          "E08.1"
+        ]
+      },
+      {
+        "id": "I03",
+        "revision": 1,
+        "level": "topic",
+        "text": "夜课账号的内容取自自费体验，尚未接付费邀约。",
+        "refs": [
+          "D59.1",
+          "D79.1"
+        ]
+      },
+      {
+        "id": "I04",
+        "revision": 1,
+        "level": "pattern",
+        "text": "写路线类内容时，她有时会先去现场核实再给建议。",
+        "refs": [
+          "E03.1",
+          "E04.1"
+        ]
+      },
+      {
+        "id": "I05",
+        "revision": 1,
+        "level": "pattern",
+        "text": "准备面试时她似乎更愿意从具体的小问题切入，不代表每次都想这样。",
+        "refs": [
+          "D62.1",
+          "D66.1"
+        ]
+      },
+      {
+        "id": "I06",
+        "revision": 1,
+        "level": "profile",
+        "text": "她可能喜欢接近一线的运营工作，具体轮岗边界还要逐项听本人说。",
+        "refs": [
+          "E04.2",
+          "E23.1",
+          "D42.1"
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "action": "correct",
+        "target": "D08.1",
+        "replacement": "D34.1"
+      },
+      {
+        "action": "correct",
+        "target": "D24.1",
+        "replacement": "D25.1"
+      },
+      {
+        "action": "correct",
+        "target": "D27.1",
+        "replacement": "E23.2"
+      },
+      {
+        "action": "correct",
+        "target": "D78.2",
+        "replacement": "D79.1"
+      }
+    ]
+  },
+  "jobs": [
+    {"id":"J01","company":"栖湾周末","title":"活动运营","created":"2026-09-02","stage":"已投","applied_on":"2026-09-02","resume":"E02","jd":"校招，线下体验活动。跟踪报名至履约，分析不同场地的到场变化，协调合作方优化活动通知。面试时请准备一个具体项目。\n日常需要和街区主理人对接排期，更新交通说明，活动前完成用户提醒，现场处理改签和补位。每周复盘报名、退订和实际到场，能说清哪个环节值得先改。周末在岗可排调休。"},
+    {"id":"J02","company":"浮桥运动","title":"用户运营","created":"2026-09-07","stage":"已投","applied_on":"2026-09-07","resume":"E17","jd":"组织新客线下体验，跟踪首课到店、七日复约。需要提出可验证的改进方案。\n你会接手一组新开球馆的体验营。每周与教练核对名单，结合课后访谈梳理新手中断的原因，和产品一起改进预约提醒。熟悉表格和基础查询即可。材料中请注明个人负责的环节。"},
+    {"id":"J03","company":"弧灯百货","title":"门店营运管培生","created":"2026-09-10","stage":"已投","applied_on":"2026-09-10","resume":"E25","jd":"前半年在门店轮岗，参加服务流程改进。需举例说明没有管理职权时如何让有顾虑的同伴愿意试一次。后续有跨省派驻可能。\n跟随师傅做班前分工、理货、客诉登记和交接。观察高峰期的排队、退换和补货，选一个门店想解决的问题，与同事商量改法。每月做一次现场展示。可以讲学校和实习中遇到过的阻力，不要求担任过管理岗位。到店面谈请预留四十五分钟。"},
+    {"id":"J04","company":"栖湾周末","title":"内容运营","created":"2026-09-02","stage":"待投","applied_on":null,"resume":null,"jd":"编辑周末手作活动图文，走访主理人，维护门店日历和路线卡。\n周五发布手作清单，活动后根据读者留言补充交通、费用和年龄限制。能独立校对路线和开课时间，有个人图文账号或校园媒体作品优先。请带一篇阅读量不高但你认为值得做的内容。"},
+    {"id":"J05","company":"弧灯百货","title":"总部内容运营","created":"2026-09-12","stage":"申请中","applied_on":null,"resume":null,"jd":"协助总部维护门店账号，统筹活动素材。举例说明你如何根据阅读和收藏数据更新选题。\n总部每周征集各店照片和顾客问题，按主题制作可复用的短内容。你会维护发布表，和线下同事核实图中动线。申请时可附个人账号、社团或校园编辑作品。关心你的取舍理由，不限粉丝数。"},
+    {"id":"J06","company":"浮桥运动","title":"商家运营","created":"2026-09-16","stage":"待投","applied_on":null,"resume":null,"jd":"拓展运动场馆，协助商家上架，跟踪场馆开课率和供给缺口。\n每周回访合作商户，记录可约时段、教练负荷和停课情况。以商家持续开课和订单履约为核心，处理场馆端上架和预约冲突，不承担终端会员增长。"},
+    {"id":"J07","company":"弧灯便利","title":"门店营运管培生","created":"2026-09-11","stage":"已投","applied_on":"2026-09-11","resume":"E25","jd":"前半年跨省驻店，每月一次晚班盘点。跟岗熟悉入库、损耗和排班。\n开业前支援外地新店，培训期由区域统一分配。试用期检查跨店交接表和盘点差异，定岗需接受周边省份调动。面谈前准备一个应对临时缺岗的方案。"},
+    {"id":"J08","company":"北陂书集","title":"社群运营","created":"2026-09-12","stage":"已投","applied_on":"2026-09-12","resume":"E17","jd":"组织换书活动，设计读书社群七日留存和拉新计划。"},
+    {"id":"J09","company":"合拍集社","title":"活动运营","created":"2026-09-03","stage":"已投","applied_on":"2026-09-03","resume":"E02","jd":"组织夜校试听，和教师一起设计候补机制。按实际参与人数结算。"},
+    {"id":"J10","company":"方格果铺","title":"用户运营","created":"2026-09-06","stage":"草稿","applied_on":null,"resume":null,"jd":"门店试吃券核销和到店二次消费追踪。维护会员礼品库存。"},
+    {"id":"J11","company":"铜灯影社","title":"用户增长","created":"2026-09-03","stage":"进度未知","applied_on":null,"resume":null,"jd":"跟踪校园渠道增长效率，负责渠道投放，管理城市预算。"},
+    {"id":"J12","company":"木纹集","title":"活动运营","created":"2026-09-04","stage":"已投","applied_on":"2026-09-04","resume":"E02","jd":"手作课程报名与到场分析，定期做用户访谈。"},
+    {"id":"J13","company":"晴窗研学","title":"课程运营","created":"2026-09-06","stage":"待投","applied_on":null,"resume":null,"jd":"支持讲师招募，整理家长的试听反馈与复购建议。"},
+    {"id":"J14","company":"半页刊","title":"校园内容运营","created":"2026-09-17","stage":"申请中","applied_on":null,"resume":null,"jd":"策划图书馆和自习室内容，关注反馈并维护资料准确性。"},
+    {"id":"J15","company":"三角帆跑团","title":"用户运营","created":"2026-09-15","stage":"已投","applied_on":"2026-09-15","resume":"E17","jd":"设计新会员激励，分析首练、复约和次月续费转化。"},
+    {"id":"J16","company":"石磴里","title":"零售管培生","created":"2026-09-12","stage":"待投","applied_on":null,"resume":null,"jd":"试用期为门店轮岗，考核高峰排队和库存管理，需服从区域调配。"},
+    {"id":"J17","company":"晚风食堂","title":"市场运营","created":"2026-09-10","stage":"已投","applied_on":"2026-09-10","resume":"E17","jd":"参与夜餐市集，维护门店合作与余餐临期折扣活动。"},
+    {"id":"J18","company":"杉盒到家","title":"用户运营","created":"2026-09-11","stage":"草稿","applied_on":null,"resume":null,"jd":"负责首单激活、复购实验和回访问卷，需理解转化指标。"},
+    {"id":"J19","company":"灯桥影城","title":"场务管培生","created":"2026-09-14","stage":"已投","applied_on":"2026-09-14","resume":"E25","jd":"观众引导、影片排期、卖品陈列和突发情况处理。"},
+    {"id":"J20","company":"纸角书房","title":"会员运营","created":"2026-09-13","stage":"已投","applied_on":"2026-09-13","resume":"E17","jd":"举办门店换书日，负责到场秩序、会员画像与社群答疑。"},
+    {"id":"J21","company":"漫丘手作","title":"活动运营","created":"2026-09-17","stage":"待投","applied_on":null,"resume":null,"jd":"维护课程页和预约流程，跟进体验课到场率。"},
+    {"id":"J22","company":"白帆课堂","title":"社群运营","created":"2026-09-18","stage":"申请中","applied_on":null,"resume":null,"jd":"独立写试听课短信，试用期间需要做一份召回实验报告。"},
+    {"id":"J23","company":"柳橙街市","title":"品牌管培生","created":"2026-09-18","stage":"待投","applied_on":null,"resume":null,"jd":"在省内门店轮岗，负责新品试饮、商户培训和现场推广。"},
+    {"id":"J24","company":"石桥运动","title":"用户运营","created":"2026-09-18","stage":"已投","applied_on":"2026-09-18","resume":"E17","jd":"维护会员打卡与次周回访。准备一段自发尝试解决问题的故事。"}
+  ],
+  "calendar": [
+    {"id":"E21","job":"J01","label":"一面","start":"2026-09-12T14:00:00+08:00","status":"已结束"},
+    {"id":"E31","job":"J03","label":"一面","start":"2026-09-19T15:30:00+08:00","status":"已约"},
+    {"id":"E30","job":"J02","label":"一面","start":"2026-09-22T16:00:00+08:00","status":"已约","previous":"2026-09-19T10:00:00+08:00"},
+    {"id":"C04","job":"J12","label":"一面","start":"2026-09-19T09:00:00+08:00","status":"已取消"},
+    {"id":"C05","job":"J19","label":"群面","start":"2026-09-24T10:00:00+08:00","status":"已约"},
+    {"id":"C06","job":"J08","label":"一面","start":"2026-09-25T16:00:00+08:00","status":"已约"}
+  ],
+  "materials": [
+    {"id":"E02","title":"林予安｜秋招简历 V1","text":"林予安 · 市场营销 · 2027 届\n灯巷到店｜用户运营实习生 2026.06—08\n「下班一小时」夜间体验课，主导到店提醒改版，到场率提升12%。\n四刻果研｜市场实习生 2026.01—03\n参与新品试饮，跟进门店核销和用户反馈，试饮券核销率60%。\n折页校园｜学生编辑 2024.09—2025.06\n负责选题、采访和排版，独立完成 9 篇推送。\n技能｜Excel 透视表、基础 SQL 查询、剪辑。\n校园项目｜桥边食堂商业策划赛 2025.11\n组织团队调研下课高峰后的用餐需求，提出临近打烊时段的便当盲盒提案，进入校赛决赛。\n校内活动｜院宣传部，参与新生报到路线信息整理。拍摄楼宇转弯位置，协助更新指引图。\n课程｜消费者行为、零售管理、市场调研。","kind":"resume"},
+    {"id":"E11","title":"试饮收尾 · 三月","text":"四刻果研｜小杯新品试饮。领券、验券都在店里。系统实际发出 240 张有效券，活动期验掉 144 张，每券限用一次。一码一券，有人领过两张。导出这版没有人数。\n三月结表备注\n① 分母由品牌系统导出，门店三列表不用再填一遍发券记录。\n② 扫码时间可能晚于实际领杯。活动期内的一次有效核销记一张，无效或重复扫码不另计。\n③ 纸质意见卡由产品同事回收，不能跟着券码查到买没买大杯。下期要不要做复购跟踪，留到周会上再提。","kind":"material"},
+    {"id":"E12","title":"体验课周会 · 八月","text":"灯巷到店｜下班一小时。到场按课前最终名单中现场签到的独立账号算，每期每个账号只算一次。七月甲期报名表有 412 行，最后留在名单的有 360 人，签到了 216 人。八月乙期最终名单 400 人，签到 288 人。两期不是同一批人。乙期换了通知文案，新加了两家离地铁近的店。\n门店沟通\n甲期表里同一账号可能改过课，别把重复行直接叫作取消。两期分别做去重，跨期不合并。\n乙期反馈里有人说交通方便，也有人提到入口标得比以前清楚。门店负责人希望保留两种说法，暂时没分开算过各自影响。下轮回访分开登记临时加班和找不到入口。","kind":"material"},
+    {"id":"E17","title":"林予安｜秋招简历 V2","text":"林予安 · 2027 届 · 用户运营\n灯巷到店｜整理 11 通回访中的入场障碍，向门店反馈楼宇入口问题。项目到场率由 60% 变为 72%。\n四刻果研｜简化试饮核销表，在两家门店试填。\n折页校园｜完成 9 篇原创推送，制作夜自习地图。\n用户研究｜在食堂出口访谈晚课后用餐的同学，整理 14 份晚餐需求，完成校赛商业策划提案。\n运营支持｜在试饮日和店员核对登记流程，保留领券码便于回查使用情况。反馈按口味归类后交产品同事。\n个人创作｜独立运营「一人份夜课」，记录个人报名、交通和入场体验。\n常用工具｜Excel 透视表、基础 SQL、手机剪辑。","kind":"resume"},
+    {"id":"E25","title":"林予安｜门店方向 V3","text":"林予安 · 市场营销 · 2027 届\n四刻果研｜和店员一起简化试饮登记，试走核销流程。\n桥边食堂策划赛｜小组组长，访谈晚餐消费需求，完成提案。\n灯巷到店｜汇总体验课用户进店时的困难，提供给门店。\n现场协作｜随一线店员梳理高峰登记步骤，结合试饮时的扫码和发杯顺序，核对导出时间。\n校园服务｜参与迎新路线指引及排班核对，标出课程冲突的时间，由负责人确认换班。\n内容核实｜参与折页校园选题，现场核对场馆夜间入口后更新地图。\n个人技能｜表格汇总、基础数据查询及图文编辑。","kind":"resume"},
+    {"id":"M3","title":"试饮招募 · 排班前","text":"四刻果研｜预计发 300 张，争取核销 180 张。和门店确认小杯到货后再上架。\n这周先把杯子和立牌发出去。排班按领券高峰往后错半小时。数字是排物料时用的估计，结表由品牌系统另出。剩余空杯不用计入核销。","kind":"plan"},
+    {"id":"M4","title":"体验课七月 · 导出说明","text":"每报名一次写入一行，改课可重复提交。七月甲期一共 412 行，最终名单另有表，不能按本文件计算取消人数。","kind":"material"},
+    {"id":"M5","title":"校赛财务组 · 讨论纪要","text":"桥边食堂｜假设当天备货 40 份，七折卖出 24 份作为测算基准。还没有跟食堂确认档期。\n成本表里的餐盒单价取社团团购报价。毛利测算包含两种折扣，队长讲访谈，财务同学讲估价。评委如果问损耗，先确认是原料还是成品。","kind":"plan"},
+    {"id":"M6","title":"一人份夜课 · 周末选题","text":"第一期路线笔记有人问能不能从停车楼上来。打算拍一段从商场侧门到教室的指引，暂时没有成片。","kind":"material"},
+    {"id":"M7","title":"工作坊 · 候补示例","text":"教学假设：开场前 30 分钟锁名单，退位由首位候补顶上。请按这个假设讨论。这个例子来自公开课练习。\n示例只设一个班。思考题：有人在锁定后退掉，门口又接受临时插班，按座位算和按账号算分别会遗漏哪些信息？","kind":"study"},
+    {"id":"M8","title":"运营自学 · 最近看的词","text":"复约和复购不是同一个数。比较不同组的通知效果要留心门店和时间段。例题假设触达 400 人，有 288 人点了链接。\n点击链接不等于报名或到课。想知道多少人上完第一节又约课，要先问清楚取消后重约算不算，以及起点是第一节课开始还是签到那一刻。","kind":"study"}
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "project": "p1",
+      "topic": "灯巷到店 · 下班一小时",
+      "title": "你们的到场变化到底是怎么来的？",
+      "current": true,
+      "turns": [
+        {
+          "id": "E14",
+          "at": "2026-09-05T20:33:00+08:00",
+          "origin": "trial",
+          "text": "我们换了提醒，后来报名到场就从六成涨到七成多。我在台上大概会讲成我把到场拉高了十二个点。",
+          "notes": []
+        },
+        {
+          "id": "E15",
+          "at": "2026-09-05T20:39:00+08:00",
+          "origin": "user",
+          "text": "以后练这题让我自己先说，一次问一个就行。我没说完先别给我参考答案。",
+          "notes": [
+            {
+              "kind": "method",
+              "start": 0,
+              "end": 33
+            }
+          ]
+        },
+        {
+          "id": "E16",
+          "at": "2026-09-06T10:05:00+08:00",
+          "origin": "user",
+          "text": "昨晚说得太满了。灯巷那次我打了 11 通回访，把找不到楼入口的反馈标在表里。门店同事照着表改了短信，几点发是带教拍的。我没主导整次改版。",
+          "notes": [
+            {
+              "kind": "personal",
+              "start": 0,
+              "end": 38
+            },
+            {
+              "kind": "team",
+              "start": 38,
+              "end": 59
+            },
+            {
+              "kind": "personal",
+              "start": 59,
+              "end": 68
+            }
+          ]
+        },
+        {
+          "id": "E20",
+          "at": "2026-09-08T21:20:00+08:00",
+          "origin": "user",
+          "text": "如果重来，我想在同一家店同一批课里随机分两组，只换短信里写不写入口。这招我回学校才想到的。",
+          "notes": [
+            {
+              "kind": "idea",
+              "start": 0,
+              "end": 45
+            }
+          ]
+        },
+        {
+          "id": "E27",
+          "at": "2026-09-11T21:05:00+08:00",
+          "origin": "user",
+          "text": "今晚赶车，只这一次你先给我两句示范，明天我自己来。",
+          "notes": []
+        },
+        {
+          "id": "E29",
+          "at": "2026-09-13T19:50:00+08:00",
+          "origin": "user",
+          "text": "这回我能说清了，重复报名按账号合并，分母看最后的名单，不拿报名表行数算。下次先练怎么排除新店离地铁更近的影响，这个我还说不顺。",
+          "notes": [
+            {
+              "kind": "personal",
+              "start": 0,
+              "end": 36
+            },
+            {
+              "kind": "difficulty",
+              "start": 36,
+              "end": 63
+            }
+          ]
+        }
+      ],
+      "answer": {"id":"A1","confirmed":false,"text":"我们换过提醒文案，到场率从六成到七成多。要补一处我实际做过的事。"}
+    },
+    {
+      "id": "q2",
+      "project": "p2",
+      "topic": "四刻果研",
+      "title": "店员忙得顾不上填表，你怎么决定哪些栏可以删？删完还能算出核销率吗？",
+      "current": true,
+      "turns": [
+        {
+          "id": "T21",
+          "at": "2026-09-10T20:06:00+08:00",
+          "origin": "trial",
+          "text": "我先说一遍。原来要填十列，店里忙起来谁也顾不上。我把表改到只剩三列，跟两位店员走了一遍，后来他们肯交了。最后拿到的数是六成的人来试饮了。",
+          "notes": []
+        },
+        {
+          "id": "T22",
+          "at": "2026-09-10T20:07:00+08:00",
+          "origin": "assistant",
+          "text": "你当时手边有哪些记录？能不能拿一张券，从发出讲到用掉？",
+          "notes": []
+        },
+        {
+          "id": "T23",
+          "at": "2026-09-10T20:11:00+08:00",
+          "origin": "user",
+          "text": "发券那头品牌有系统，我这边只跟门店收领券码、门店和核销时间。靠码找回是哪张券，另外两格看在哪家店、是不是活动期内用的。",
+          "notes": [
+            {
+              "kind": "personal",
+              "start": 0,
+              "end": 59
+            }
+          ]
+        },
+        {
+          "id": "T24",
+          "at": "2026-09-10T20:15:00+08:00",
+          "origin": "user",
+          "text": "刚才最后一句得改。我又翻了三月那版，发出去的有效券有240张，验掉144张。有人领了两张，我可不知道一共来了多少人。",
+          "notes": [
+            {
+              "kind": "personal",
+              "start": 0,
+              "end": 58
+            }
+          ]
+        },
+        {
+          "id": "T25",
+          "at": "2026-09-14T12:23:00+08:00",
+          "origin": "user",
+          "text": "这题我想换个练法。你就当在收银台值班，听我说完要留哪几格，挑一格问我能不能再省掉。",
+          "notes": [
+            {
+              "kind": "method",
+              "start": 0,
+              "end": 41
+            }
+          ]
+        }
+      ],
+      "answer": {"id":"A2","confirmed":true,"text":"我把试饮登记简化成领券码、门店和核销时间，和两位店员走了一遍。最后的六成是按有效券张数算的。"}
+    },
+    {
+      "id": "q3",
+      "project": "p3",
+      "topic": "纸舟校园换书",
+      "title": "换书摊前排起了队，学长担心收错书，你当时怎么跟他商量的？",
+      "current": true,
+      "turns": [
+        {
+          "id": "T31",
+          "at": "2026-09-11T15:42:00+08:00",
+          "origin": "trial",
+          "text": "这事儿我没写进简历，先在这儿口头试试。学校纸舟换书那天快下雨了，队尾都挡住隔壁摊了。我就把还书的和挑书的分开了。",
+          "notes": []
+        },
+        {
+          "id": "T32",
+          "at": "2026-09-11T15:43:00+08:00",
+          "origin": "assistant",
+          "text": "那会儿学长说了什么？就从他开口的地方接着讲吧。",
+          "notes": []
+        },
+        {
+          "id": "T33",
+          "at": "2026-09-11T15:46:00+08:00",
+          "origin": "user",
+          "text": "他问我丢了算谁的。刚才讲得像我能直接改规矩似的，其实我是临时来补位的。我问他能不能先借最边上那张桌子试试，还书的人和书都贴同号纸条，挑书的照旧登记。",
+          "notes": [
+            {
+              "kind": "personal",
+              "start": 0,
+              "end": 74
+            }
+          ]
+        },
+        {
+          "id": "T34",
+          "at": "2026-09-11T15:49:00+08:00",
+          "origin": "user",
+          "text": "后面我拿着纸条跟他对，头拨都对上了，他才让旁边的桌子也照着来。我只记得这段，排队究竟快了多少，当时没计时。",
+          "notes": [
+            {
+              "kind": "personal",
+              "start": 0,
+              "end": 53
+            }
+          ]
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "q4",
+      "project": "p4",
+      "topic": "桥边食堂策划赛",
+      "title": "为什么提议打烊前卖便当盲盒？作为组长，你把这个想法推进到了哪一步？",
+      "current": true,
+      "turns": [
+        {
+          "id": "T41",
+          "at": "2026-09-13T10:32:00+08:00",
+          "origin": "trial",
+          "text": "我带着组员在桥边食堂做了晚餐盲盒，专挑打烊前半小时卖。哎，一说做了就听着像我真去摆过摊。",
+          "notes": []
+        },
+        {
+          "id": "T42",
+          "at": "2026-09-13T10:36:00+08:00",
+          "origin": "user",
+          "text": "重来。去年十一月参加商业策划赛，我做了14份晚餐访谈，提了打烊前半小时把便当做成盲盒卖。策划书大家分着写的，最后进了校赛决赛，食堂没接，也没试卖。",
+          "notes": [
+            {
+              "kind": "personal",
+              "start": 0,
+              "end": 44
+            },
+            {
+              "kind": "team",
+              "start": 44,
+              "end": 73
+            }
+          ]
+        },
+        {
+          "id": "T43",
+          "at": "2026-09-13T10:37:00+08:00",
+          "origin": "assistant",
+          "text": "如果我追问，怎么知道晚来吃饭的人愿意买看不见菜色的便当，你会怎么接？",
+          "notes": []
+        },
+        {
+          "id": "T44",
+          "at": "2026-09-13T10:41:00+08:00",
+          "origin": "user",
+          "text": "这句我会卡。我现在倒想拿同价的明菜单和盲盒给人选，看他们掏钱买哪种。比赛那会儿没做过这个。",
+          "notes": [
+            {
+              "kind": "difficulty",
+              "start": 0,
+              "end": 6
+            },
+            {
+              "kind": "idea",
+              "start": 6,
+              "end": 45
+            }
+          ]
+        },
+        {
+          "id": "T45",
+          "at": "2026-09-17T20:48:00+08:00",
+          "origin": "user",
+          "text": "今天就帮我听开头，听见我说成卖过就打断我。后面的组长分工等我顺了再练。",
+          "notes": []
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "q5",
+      "project": "p5",
+      "topic": "一人份夜课",
+      "title": "你自己做的夜课账号，下一篇会选什么题？你是怎么决定的？",
+      "current": true,
+      "turns": [
+        {
+          "id": "T51",
+          "at": "2026-09-15T18:21:00+08:00",
+          "origin": "trial",
+          "text": "要是面试官问我平时在做什么，我想聊一人份夜课。八月底开始写的，写下班后一个人能去哪儿。到现在发了六篇，教人找教室那篇收藏最多。",
+          "notes": []
+        },
+        {
+          "id": "T52",
+          "at": "2026-09-15T18:22:00+08:00",
+          "origin": "assistant",
+          "text": "假设周末只够写一篇，能先说个具体标题吗？",
+          "notes": []
+        },
+        {
+          "id": "T53",
+          "at": "2026-09-15T18:25:00+08:00",
+          "origin": "user",
+          "text": "《下班赶夜课，跟着导航到了楼下然后呢？》我想试试拍一组从楼下拐到教室门口的图。题目刚想的，还没拍。",
+          "notes": [
+            {
+              "kind": "idea",
+              "start": 0,
+              "end": 49
+            }
+          ]
+        },
+        {
+          "id": "T54",
+          "at": "2026-09-15T18:28:00+08:00",
+          "origin": "user",
+          "text": "我一提到找入口，朋友就以为这是实习公司让我做的号。开头我得加半句，课是我自己去上的，号也是我自己在写。收藏多让我想接着写路线，光看收藏我也不知道人家最后去没去。",
+          "notes": [
+            {
+              "kind": "personal",
+              "start": 0,
+              "end": 80
+            }
+          ]
+        }
+      ],
+      "answer": null
+    },
+    {
+      "id": "q6",
+      "project": "p6",
+      "topic": "折页校园",
+      "title": "做夜自习地图时，有同学说你标的入口晚上不开，你怎么核实和处理的？",
+      "current": true,
+      "turns": [
+        {
+          "id": "T61",
+          "at": "2026-09-16T19:13:00+08:00",
+          "origin": "trial",
+          "text": "我在折页做学生编辑，一共独立写了九篇推送。有篇夜自习地图是我跑了六个地方做出来的。收到读者反馈，我马上就把图书馆的入口改了。",
+          "notes": []
+        },
+        {
+          "id": "T62",
+          "at": "2026-09-16T19:14:00+08:00",
+          "origin": "assistant",
+          "text": "先停在收到反馈那一刻。对方具体说了什么，你接下来去了哪里？",
+          "notes": []
+        },
+        {
+          "id": "T63",
+          "at": "2026-09-16T19:17:00+08:00",
+          "origin": "user",
+          "text": "不对，没马上改。同学说图上标的那个门晚上不开，我第二天去问过保安才改的。现在让我背具体几点关门我真背不出来。",
+          "notes": [
+            {
+              "kind": "personal",
+              "start": 0,
+              "end": 54
+            }
+          ]
+        },
+        {
+          "id": "T64",
+          "at": "2026-09-16T19:20:00+08:00",
+          "origin": "trial",
+          "text": "再试个短的。我做夜自习地图时有个同学提醒我，图书馆那道门晚上不开。我才意识到，地图上标出有个门还不够，得知道大家去自习的那个时间能不能走。第二天我就去问了保安，核实完才改图。",
+          "notes": []
+        },
+        {
+          "id": "T65",
+          "at": "2026-09-16T19:24:00+08:00",
+          "origin": "user",
+          "text": "这题下次从读者那句话开始问我吧。总从做了多少篇讲起，我又把最有意思的地方挤到最后了。",
+          "notes": [
+            {
+              "kind": "method",
+              "start": 0,
+              "end": 42
+            }
+          ]
+        }
+      ],
+      "answer": {"id":"A6","confirmed":true,"text":"读者指出图书馆的门晚上关着，我第二天向保安核实后才改了夜自习地图。"}
+    },
+    {
+      "id": "q7",
+      "project": "p1",
+      "topic": "灯巷到店 · 下班一小时",
+      "title": "假如增加新店，怎样比较不同期次的到场情况？",
+      "current": false,
+      "turns": [],
+      "answer": null
+    },
+    {
+      "id": "q8",
+      "project": "p2",
+      "topic": "四刻果研",
+      "title": "试饮后如何确认有多少人再次购买？",
+      "current": false,
+      "turns": [],
+      "answer": null
+    },
+    {
+      "id": "q9",
+      "project": "p3",
+      "topic": "纸舟校园换书",
+      "title": "如果再有人担心丢书，你会先试哪一步？",
+      "current": false,
+      "turns": [],
+      "answer": null
+    },
+    {
+      "id": "q10",
+      "project": "p4",
+      "topic": "桥边食堂策划赛",
+      "title": "怎样检验用户真的愿意买盲盒？",
+      "current": false,
+      "turns": [],
+      "answer": null
+    },
+    {
+      "id": "q11",
+      "project": "p5",
+      "topic": "一人份夜课",
+      "title": "收藏多是否意味着读者会去上课？",
+      "current": false,
+      "turns": [],
+      "answer": null
+    },
+    {
+      "id": "q12",
+      "project": "p6",
+      "topic": "折页校园",
+      "title": "怎样决定地图下一次更新哪些地点？",
+      "current": false,
+      "turns": [],
+      "answer": null
+    }
+  ],
+  "reviews": [
+    {"id":"E28","session":"E21","question":"q1","at":"2026-09-12T15:06:00+08:00","text":"她拿手在纸上画了个空位，问开场前有人退掉，另一个人顶上，这个位置到底数谁。我说了三遍按账号去重，她还是摇头。出来才发现我根本没问过名单几点锁。"}
+  ]
+}

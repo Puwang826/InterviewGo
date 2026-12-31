@@ -1,0 +1,18 @@
+.feedback-links {
+  display:inline-flex; align-items:center; gap:12px; flex-wrap:wrap;
+  vertical-align:middle; margin-inline-start:6px;
+}
+.feedback-links a {
+  gap:3px; min-height:30px; color:var(--muted); font-size:13px; font-weight:450;
+  white-space:nowrap;
+}
+.feedback-links a:hover, .feedback-links a:focus-visible { color:var(--green) }
+.desk-more-list .feedback-links { display:flex; justify-content:space-between; margin:0 9px; gap:4px }
+.desk-more-list .feedback-links a { min-height:38px; padding-inline:3px }
+.desk-more-list .feedback-links a:focus-visible { outline-offset:0 }
+.topbar:has(.feedback-links), .notice:has(.feedback-links) { flex-wrap:wrap }
+@media (max-width:540px) {
+  .topbar .feedback-links { margin-inline-start:0 }
+  .topbar .feedback-links:not(:last-child) { order:1; margin-left:auto }
+  .feedback-links a { min-height:34px }
+}

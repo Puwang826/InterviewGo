@@ -1,0 +1,34 @@
+.access-choices { display: grid; gap: 8px; }
+.access-choices label {
+  display: grid; grid-template-columns: 22px minmax(0,1fr) 16px;
+  gap: 13px; align-items: center; padding: 14px 16px;
+  cursor: pointer; border: 1px solid var(--line); border-radius: 9px;
+}
+.access-choices label > svg { color: var(--green); justify-self: center; }
+.access-choices label:hover { border-color: #a4b3c8; }
+.access-choices label:has(:checked) { background: var(--pale); border-color: var(--green); }
+.access-choices label:has(:focus-visible) { outline: 2px solid #5576aa; outline-offset: 3px; }
+.access-choices label:has(:disabled) { cursor: default; opacity: .72; }
+.access-choices strong { font-size: 15px; font-weight: 600; }
+.access-choices em { margin-left: 9px; font-size: 12px; color: var(--green); font-style: normal; }
+.access-choices small { display: block; font-size: 13px; line-height: 1.65; margin-top: 2px; color: #565955; }
+.access-intro .access-choices { margin-top: 23px; gap: 12px; }
+.access-intro .access-choices strong { font-size: 16px; }
+.access-intro .access-choices small { font-size: 14px; }
+.access-footer { display: flex; justify-content: flex-end; margin-top: 16px; gap: 9px; }
+.access-intro .access-footer { margin-top: 22px; }
+.access-panel .access-choices { display: grid; margin-top: 12px; }
+.access-panel .access-choices label { padding: 10px 14px; gap: 10px; }
+.access-terms, .access-panel > p { font-size: 13px; margin-top: 12px; line-height: 1.65; }
+.access-terms b { color: var(--ink); overflow-wrap: anywhere; }
+.access-terms details { margin-top: 5px; }
+.daily-advanced { margin: 18px 0; border-block: 1px solid var(--line); padding-block: 13px; }
+.daily-advanced > summary { cursor: pointer; font-size: 14px; }
+.daily-advanced[open] > summary { margin-bottom: 16px; }
+@media (max-width: 520px) {
+  .access-choices label, .access-panel .access-choices label { gap: 8px; padding: 12px 10px; }
+  .access-intro .intro-title { gap: 5px; }
+  .access-intro .intro-title h1 { font-size: 21px; }
+  .access-intro .intro-title svg { width: 42px; }
+  .access-intro .access-choices small { font-size: 13px; }
+}

@@ -1,0 +1,16 @@
+name: 助手回答有误
+description: 助手理解错了、记混了，或给出了没有依据的回答。
+title: "【助手】"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里的反馈会公开。请隐去个人信息，不要贴简历、完整对话或密钥。安全漏洞请勿公开提交。
+  - type: textarea
+    id: feedback
+    attributes:
+      label: 你问了什么，助手哪里答错了？
+      description: 用自己的话概括就好，无需贴原文。涉及记忆时，可以补充之前纠正过什么、当时允许助手查哪些资料。版本和模型名称选填。
+      placeholder: 我问这周有哪些面试。助手把上周取消的一场也列进来了，我只想看本周已确定的安排。
+    validations:
+      required: true

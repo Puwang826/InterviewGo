@@ -1,0 +1,18 @@
+.agent-access { min-width: 0; max-width: 100%; text-align: left }
+.agent-actions, .agent-line {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin: 12px 0;
+}
+.agent-line { justify-content: space-between; margin: 0; overflow-wrap: anywhere }
+.agent-actions button, .agent-batch button { font-size: 14px; min-height: 34px; padding: 5px 11px }
+.agent-actions button[aria-pressed=true] { background: var(--pale); color: var(--green); border-color: var(--green) }
+.agent-batch {
+  margin: 12px 0; padding: 16px 19px; display: grid; gap: 10px; justify-items: start;
+  grid-template-columns: minmax(0, 1fr); border: 1px solid #c5ded4; border-radius: 14px; background: #f5fbf8;
+}
+.agent-batch > .agent-line, .agent-batch details, .agent-guess { width: 100% }
+.agent-batch summary, .agent-guess summary { color: var(--green); cursor: pointer; font-weight: 550 }
+.agent-batch details > p { font-size: 14px; margin: 8px 0 }
+.agent-batch li { padding: 12px 0; border-top: 1px solid var(--line) }
+.agent-batch .job-editor { width: 100%; margin: 10px 0 0 }
+.agent-guess { background: #faf7ef; padding: 12px 15px; border-radius: 10px }
+.agent-guess strong { color: #785011 }

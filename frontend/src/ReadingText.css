@@ -1,0 +1,47 @@
+.reading-text {
+  min-width:0;
+  max-width:100%;
+  overflow-wrap:anywhere;
+  white-space:pre-wrap;
+  line-height:inherit;
+  color:inherit;
+}
+.reading-text .reading-title {
+  margin-block:.7em .12em;
+  line-height:1.6;
+  font-size:1.04em;
+  font-weight:650;
+  color:var(--ink);
+}
+.reading-text .reading-title:first-child { margin-top:0 }
+.reading-text strong { font-weight:650 }
+.reading-text .reading-number { color:var(--green); font-weight:600; padding-inline-end:.25em }
+/* 只做视觉断行。选中复制仍是原话，引用位置不因插入换行而偏移。 */
+.reading-text .reading-number.wrap::before { content:"\A"; white-space:pre }
+.reading-text :is(ul,ol) { padding:0 0 0 1.5em; margin:.25em 0 }
+.reading-text ul { list-style:disc }
+.reading-text ol { padding-inline-start:2.2em }
+.reading-text li { display:list-item; border:0; margin:.1em 0; padding:0 0 0 .15em }
+.reading-text li::marker { color:var(--green) }
+.reading-text code {
+  font-family:ui-monospace,Consolas,monospace;
+  font-size:.93em;
+  padding:.07em .28em;
+  background:var(--pale);
+  border-radius:4px;
+  color:var(--ink);
+}
+.reading-text pre {
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  max-width:100%;
+  margin:.45em 0;
+  padding:.6em .8em;
+  background:var(--pale);
+  border-radius:8px;
+  font:inherit;
+  line-height:1.6;
+  tab-size:4;
+}
+.reading-text pre code { padding:0; background:transparent }
+.pm-excerpt > .reading-text:not(:has(> :is(div,ul,ol,pre))) { display:inline }

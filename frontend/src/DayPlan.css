@@ -1,0 +1,171 @@
+.desk .desk-today { grid-template-columns: minmax(0, 1fr); margin: 0; }
+.open-desk .desk-shortcuts { display:flex; justify-content:center; align-items:center; gap:6px clamp(12px,2vw,24px); }
+.open-desk .desk-shortcuts button { min-height:36px; }
+.open-desk .desk-shortcuts button:last-child:nth-child(3) { color:#924a23 }
+.paper-top .desk-date { font-size:13px; letter-spacing:0; font-weight:400; margin-left:4px; }
+.paper-top .desk-date::before { display:none; }
+.desk .desk-paper.paper-home { align-self:start; max-height:100%; }
+.desk .desk-paper.paper-home:has(.desk-import-page) { width:min(92%,540px); }
+.desk .desk-import-page .import-draft { background:#f3f6fb; border-color:#e3e8f1; flex-wrap:wrap; margin:0 0 16px; }
+.open-desk .page-home .desk-import-page .desk-imports { display:grid; grid-template-columns:minmax(0,1fr); margin:0; gap:0; }
+.desk .desk-import-page .desk-imports button {
+  width:100%; min-height:55px; padding:6px 4px; gap:12px; color:var(--ink); font-size:16px;
+  border-radius:0; border-bottom:1px solid var(--line);
+}
+.desk-import-page .desk-imports button svg { display:block; }
+.desk .desk-import-page .desk-imports button:last-child { border:0; }
+.desk-import-page .desk-imports button::after {
+  content:""; width:7px; height:7px; margin:0 6px 0 auto;
+  border:solid var(--muted); border-width:1.5px 1.5px 0 0; transform:rotate(45deg);
+}
+.day-plan, .home-suggest {
+  min-width: 0;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+  scroll-margin-top: 32px;
+}
+.home-suggest .home-alternative { color: var(--green); }
+.home-suggest {
+  padding: 14px 0 4px;
+  border-top: 1px solid var(--line);
+}
+.home-line, .home-choices, .home-source, .day-buttons, .day-time, .day-fields {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+.home-line, .home-source, .day-fields { justify-content: space-between; }
+.home-line h3 { min-width: 0; flex: 1; font-weight: 550; font-size: 15px; }
+.home-choices { gap: 6px; padding: 8px 0; }
+.home-choices button {
+  padding: 4px 10px;
+  border-radius: 18px;
+  font-size: 13px;
+  font-weight: 400;
+  min-height: 32px;
+}
+.home-choices button[aria-pressed=true] {
+  background: var(--pale);
+  color: var(--green);
+  border-color: transparent;
+}
+.home-suggest .home-question { display: flex; gap: 14px; width: 100%; }
+.home-question > small { flex: none; }
+.home-question > span { flex: 1; }
+.home-source small { margin-right: 10px; }
+.home-source .desk-text {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+.home-source .import-link { margin: 0; }
+.day-plan .desk-text, .home-suggest .desk-text { font-size: 14px; }
+.day-plan small, .home-suggest small, .day-plan p, .home-suggest p { font-size: 13px; }
+.home-suggest .home-alternative { margin-top: 6px; font-size: 13px; }
+.home-request { margin: 8px 0 16px; }
+.home-request > input, .home-request > p, .home-result { margin-block: 8px; }
+.home-pick { overflow-y: auto; max-height: 218px; border-block: 1px solid var(--line); }
+.home-pick label {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 6px 3px;
+  cursor: pointer;
+}
+.home-result {
+  padding: 12px 16px;
+  background: #f3f6fb;
+  border-left: 3px solid #99b4df;
+  border-radius: 2px 7px 7px 2px;
+  margin-block: 10px;
+}
+.day-overview, .day-overview > div, .day-actions, .day-tools, .day-save,
+.day-time label, .day-fields label, .day-more > summary, .day-tools summary {
+  display:flex; align-items:center; gap:6px 14px; flex-wrap:wrap;
+}
+.day-overview { justify-content:space-between; padding-bottom:10px; }
+.day-overview strong { font-size:17px; font-weight:600; }
+.day-overview span, .day-overview > .desk-text { color:var(--muted); }
+.day-list { margin:0; padding:0; list-style:none; }
+.day-list > .day-row {
+  display:grid; grid-template-columns:26px minmax(0,1fr) auto; align-items:start;
+  padding:16px 0; gap:4px 12px; border-bottom:0; border-block-start:1px solid var(--line);
+}
+.day-list > .day-row:last-child { border-bottom:1px solid var(--line); }
+.day-index, .day-row .day-check { justify-self:center; color:#75736d; margin-top:3px; font-variant-numeric:tabular-nums; }
+.day-row .day-check {
+  min-height:22px; width:22px; padding:0; border:1.4px solid #b6b5ae; border-radius:50%;
+}
+.day-row .day-check:not(:hover,:focus-visible) svg { visibility:hidden; }
+.day-entry { min-width:0; }
+.desk .day-entry .day-name {
+  display:inline-flex; min-height:28px; align-items:baseline; flex-wrap:wrap; gap:1px 12px;
+  font-size:16px; font-weight:400; line-height:1.65; text-align:left;
+}
+.day-entry .day-name bdi { min-width:0; overflow-wrap:anywhere; }
+.day-name > span { display:inline-flex; gap:4px; align-items:center; font-size:14px; color:#af422d; }
+.day-entry small, .day-entry p { margin-top:2px; display:block; }
+.day-row[data-state=done] .day-name { text-decoration:line-through; }
+.day-row:not([data-state=todo]) .day-name { color:var(--muted); }
+.day-row[data-first=true] .day-index { color:#af422d; font-weight:600; }
+.day-row[data-first=true] .day-check { border-color:#c45437; }
+.day-row[data-first=true] .day-name { font-size:17px; font-weight:600; }
+.day-row[data-first=true] .day-entry p { color:#495c79; }
+.day-actions { justify-content:flex-end; margin-top:-4px; font-variant-numeric:tabular-nums; }
+.day-actions .desk-text { color:var(--muted); font-size:13px; gap:5px; }
+.day-actions .desk-text:last-child { margin-left:6px; }
+.day-tools { margin-block:8px; gap:6px 22px; color:#36567e; }
+.day-tools > .home-request { margin:0; }
+.day-tools > .home-request[open] { flex-basis:100%; }
+.day-more > summary, .day-tools > details > summary {
+  cursor:pointer; width:fit-content; min-height:36px; font-size:14px; gap:6px; list-style:none;
+}
+.day-more > summary:hover, .day-tools > details > summary:hover { text-decoration:underline; text-underline-offset:4px; }
+.day-more[open] > summary svg, .day-tools details[open] > summary svg:last-child { transform:rotate(180deg); }
+.day-more { border-top:1px dashed var(--line); padding-top:8px; color:var(--muted); }
+.day-more .desk-status-pair { border:0; padding-top:9px; }
+.day-more > :not(summary), .day-tools > details[open] > :not(summary) { color:var(--ink); }
+.day-save {
+  justify-content:flex-end; padding:10px 0 4px; background:#fff;
+  position:sticky; z-index:1; bottom:calc(-1 * var(--gap) - 4px);
+}
+.day-save small { margin-right:auto; }
+.day-save button { font-size:14px; }
+.day-panel [role=alert] { color:#a13824; margin-top:8px; }
+.day-editor { grid-column:2/-1; display:grid; gap:8px; min-width:0; }
+.day-time, .day-time label, .day-fields label { gap:6px; font-size:13px; }
+.day-time .desk-text { margin-left:6px; color:#36567e; }
+.day-fields .picker { flex: 1 1 200px; }
+.day-fields .picker input { font-size:14px; padding-block:5px; min-height:36px }
+.day-plan input[type=number] { width: 88px; padding: 5px 7px; font-size: 14px; }
+.day-plan .day-buttons .desk-text { font-size: 13px; color:#36567e; }
+.day-plan .day-buttons .day-remove { color:#a13824; }
+.day-buttons .day-fold { margin-left:auto; min-height:36px; padding:4px 11px; font-size:13px; }
+.desk-today .task-confirm { background:#f3f6fb; color:var(--ink); }
+@media (max-width:1000px) and (min-height:496px) {
+  .desk .desk-paper.paper-home { max-height:calc(100% + 74px); }
+}
+@media (max-width: 650px) {
+  .paper-home .paper-top .desk-date { margin:0; font-size:12px; }
+  .day-overview > div { gap:2px 8px; }
+  .day-overview > .desk-text { font-size:13px; gap:4px; }
+  .day-overview strong { font-size:15px; }
+  .day-overview { gap:3px 8px; }
+  .day-list > .day-row { grid-template-columns:22px minmax(0,1fr); gap:4px 9px; padding:13px 0 7px; }
+  .day-actions { grid-column:2; justify-content:flex-start; margin-top:0; }
+  .day-actions > span { margin-right:auto; font-size:13px; }
+  .day-actions button:last-child svg { display:none; }
+  .day-name > span { font-size:13px; }
+  .desk .day-entry .day-name, .day-row[data-first=true] .day-name { font-size:15px; }
+  .day-save { gap:4px 8px; padding-bottom:9px; }
+  .day-save small { font-size:12px; }
+  .day-save button.primary { padding-inline:10px; }
+  .day-more > summary { font-size:13px; }
+  .home-suggest .home-question { gap: 7px; }
+  .day-fields .picker { flex-basis: 100%; }
+}
+@media (max-width:355px) {
+  .day-overview > .desk-text svg, .paper-home .desk-date { display:none; }
+  .day-save small { flex-basis:100%; }
+  .open-desk .desk-shortcuts button { gap:4px; }
+}

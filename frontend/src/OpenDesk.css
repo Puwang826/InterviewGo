@@ -1,0 +1,247 @@
+/* 书桌只有一层工作纸。输入区按实际高度让出空间，工具内部保留自己的滚动。 */
+.open-desk {
+  --paper:#fff; --desk-sticky:0px; --desk-rail:0px;
+  --side:clamp(108px,10.85vw,168px); --above:clamp(54px,8.8dvh,86px);
+  --pad:clamp(14px,2vw,32px); --head:48px; --gap:14px;
+  position:relative; isolation:isolate; overflow:hidden; color:var(--ink); background:var(--table);
+  display:grid; grid-template-rows:var(--above) minmax(0,1fr) auto;
+  height:100dvh; min-height:0; width:100%; padding-bottom:18px;
+}
+.open-desk[hidden],.open-desk [hidden] { display:none!important }
+.open-desk :focus-visible { outline-color:#5576aa }
+.open-desk ::selection { background:#dce6f8; color:var(--ink) }
+.open-desk :is(input,select,textarea) { accent-color:#456797 }
+.open-desk :is(.desk-search,.entry-compose):focus-within { border-color:#7190bb; box-shadow:0 0 0 3px #416db219 }
+.open-desk :is(.desk-page,.desk-dialog,.desk-header) button.primary { background:#333335;color:white }
+.open-desk :is(.desk-page,.desk-dialog,.desk-header) button.primary:hover:enabled { background:#171719 }
+.open-desk .desk-page button:not(.primary):hover:enabled {color:#294b76; border-color:#bdcee3}
+.open-desk .desk-page .job-table th { color:#555860; background:#f2f3f6 }
+.open-desk .job-table tbody tr:hover {background:#f6f8fc}
+.open-desk :is(.job-filters button[aria-pressed=true],.job-status.submitted,.library-ops .library-use:hover:enabled) {
+  color:#284c79; background:#e8effa
+}
+.open-desk .desk-page .desk-meter .planned {background:#a8bddf}
+.open-desk .entry-compose { border-color:#d4d7e0 }
+.open-desk .desk-header {
+  position:absolute; inset:0 0 auto; height:min(8dvh,72px); min-height:42px;
+  display:flex; justify-content:space-between; padding:0 4%; z-index:9;
+  background:transparent; pointer-events:none;
+}
+.open-desk .desk-header button,.open-desk .desk-more-list { pointer-events:auto }
+.open-desk .desk-header::after { display:none }
+.open-desk .desk-brand,.open-desk .desk-brand[aria-current=page] { width:auto; color:var(--ink) }
+.open-desk .desk-brand span { display:inline }
+.open-desk .desk-tools { gap:3px }
+.open-desk .desk-tools > .desk-arrange { width:auto; font-size:13px; gap:9px; margin-right:9px }
+.open-desk .desk-tools > button:not(.desk-arrange),.open-desk .desk-more > button { width:31px }
+.open-desk .desk-more-list { max-height:min(74vh,400px); overflow:auto }
+.open-desk .desk-more-list button { min-height:39px }
+.desk-paper {
+  grid-row:2; min-height:0; min-width:0; width:min(calc(100% - var(--side) * 2),1280px);
+  margin-inline:auto; display:flex; flex-direction:column; position:relative;
+  background:white; border-radius:8px; box-shadow:var(--paper-stack);
+}
+.desk-paper .paper-top {
+  display:flex;align-items:center; gap:10px; padding:0 var(--pad); height:var(--head);
+  flex:none; border-bottom:1px solid var(--line); font-size:21px; letter-spacing:-.03em;
+}
+.paper-top .quiet { margin-left:auto; border:0; font-size:13px; font-weight:400; min-height:30px; padding:4px }
+.open-desk .desk-page {
+  --desk-room:100%;
+  flex:1; width:100%; margin:0; min-height:0; padding:var(--gap) var(--pad) calc(var(--gap) + 4px);
+  overflow:auto; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:#d4d2cb transparent;
+}
+.open-desk .desk-page .desk-heading { margin-bottom:13px; gap:10px }
+.open-desk :is(.job-heading,.library>.desk-heading,.prep-index>.desk-heading,.desk-history>.desk-heading) h1 {
+  position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%);
+}
+.open-desk .desk-heading .desk-actions { margin-left:auto }
+.open-desk .desk-actions button { min-height:35px }
+.open-desk .desk-page .job-overview { margin-top:0 }
+.open-desk .page-home .desk-imports { margin:2px 0 22px; justify-content:start }
+.open-desk :is(.paper-home,.paper-history) { max-width:840px }
+.open-desk:has(.paper-home:not([hidden]),.paper-history:not([hidden])) { padding-bottom:38px }
+.paper-interviews {
+  box-shadow:0 2px 0 #ebe9e1,0 6px 0 #fff,0 11px 0 var(--red),0 20px 24px -8px #47331823;
+}
+.paper-interviews .paper-top { background:var(--red); border:0; color:white; border-radius:8px 8px 0 0 }
+.paper-interviews .paper-top .quiet { color:white }
+.paper-interviews .paper-top .quiet:hover { background:#ffffff25 }
+.paper-interviews:before,.paper-interviews:after {
+  content:""; position:absolute; top:-9px; left:33%; height:22px; width:6px;
+  border-radius:9px; border:3px solid #423c37; background:#dfd7ca; pointer-events:none;
+}
+.paper-interviews:after { left:auto; right:33% }
+.paper-files { box-shadow:0 0 0 7px #f6bf56,0 9px 0 6px #ffdc87,0 22px 28px -9px #6f410627 }
+.paper-files:before {
+  content:"";position:absolute;top:-16px;left:-7px;z-index:-1;width:21%;height:20px;
+  border-radius:8px 9px 0 0; background:#f6bf56;transform:skewX(22deg);transform-origin:bottom;
+}
+.paper-prep {
+  border-inline:13px solid #99b4df;border-right-width:4px;
+  box-shadow:0 3px 0 #eee,0 7px 0 #fff,0 11px 0 #9bb5df,0 20px 26px -7px #39445228;
+}
+.paper-prep:before {
+  content:"";position:absolute;top:0;right:18%;width:19px;height:35px;background:#e26449;
+  clip-path:polygon(0 0,100% 0,100% 100%,50% 72%,0 100%); pointer-events:none;
+}
+.paper-jobs:before,.paper-jobs:after {
+  content:"";position:absolute; inset:0; transform:rotate(-.65deg); background:#fff;
+  border:1px solid #f0eee8; border-radius:6px; box-shadow:0 4px 6px #57463112; z-index:-1;
+}
+.paper-jobs:after {transform:rotate(.8deg)}
+.paper-jobs .paper-top:before {
+  content:"";position:absolute; top:-10px;right:19%; width:15px;height:40px;
+  border-radius:14px; border:3px solid #607fd4; transform:rotate(9deg); pointer-events:none
+}
+.open-desk .desk-prompt {
+  position:absolute; top:50%; left:50%; width:min(85%,clamp(440px,36vw,560px));
+  transform:translate(-50%,-50%); text-align:center; z-index:2;
+}
+.open-desk .desk-dialog { min-width:0; margin:0; text-align:left }
+.open-desk .desk-composer,.open-desk .desk-composer:focus-within {
+  display:grid; grid-template-columns:auto minmax(0,1fr) auto; gap:0 13px; align-items:center;
+  width:100%; padding:0 0 6px; margin:0; border:0; border-bottom:1px solid #8c8b85;
+  background:none; box-shadow:none; border-radius:0;
+}
+.open-desk .desk-composer:focus-within { border-color:#302e2d }
+.open-desk .lookup-speaker { color:#403b34; padding:0; border:0; align-self:end }
+.open-desk .companion { width:64px;height:auto; position:relative; top:13px }
+.open-desk .desk-composer textarea {
+  min-height:0; max-height:90px; height:auto; field-sizing:content; resize:none;
+  padding:0; border:none; outline:none; border-radius:0; color:#232221; background:none;
+  font-size:clamp(26px,2.4vw,38px);font-weight:500;line-height:1.52;letter-spacing:-.025em;
+}
+.open-desk .desk-composer textarea:not(:placeholder-shown) { font-size:21px }
+.open-desk .desk-composer textarea::placeholder { color:#272623 }
+.open-desk .desk-composer textarea:focus::placeholder { color:#888781 }
+.open-desk .desk-submit,.open-desk .desk-submit:disabled,.open-desk .desk-submit:hover:enabled {
+  padding:2px; min-height:34px; width:38px; border:0; color:#db4e30; background:none; opacity:1
+}
+.open-desk .desk-submit svg { display:block; width:29px; height:29px }
+.open-desk .desk-message-actions {display:flex;align-items:center;gap:2px}
+.open-desk .desk-scope {position:relative}
+.open-desk .desk-scope > button {
+  width:32px;min-height:34px;padding:0;border:none;color:#75746f;background:transparent
+}
+.open-desk .desk-scope > button:is(:hover,[aria-expanded=true]) {background:#e5ebf3;color:#325070}
+.open-desk .desk-scope-summary {
+  position:absolute;bottom:calc(100% + 7px);right:-28px;z-index:5;
+  padding:13px 15px 9px;width:min(310px,77vw);max-height:min(47dvh,300px);overflow:auto;
+  font-size:13px;line-height:1.55;background:var(--surface);color:var(--ink);
+  border:1px solid var(--line);box-shadow:0 6px 22px #39332814;border-radius:12px;
+}
+.open-desk .desk-scope-summary p {margin:5px 0;white-space:pre-line;overflow-wrap:anywhere;color:var(--muted)}
+.open-desk .desk-scope-summary .desk-text {padding:0;min-height:30px;font-size:13px;color:#325070}
+.open-desk .desk-receipt {display:block;margin-top:6px;color:var(--muted);font-size:13px}
+.open-desk :is(.desk-send,.desk-example) {
+  position:absolute; top:calc(100% + 9px); width:100%; justify-content:center; color:#67655f;
+  text-align:center; font-size:13px; line-height:1.5;
+}
+.open-desk .desk-send:not(:has(span:not(:empty))) { display:none }
+.open-desk .desk-send button { border:none; padding:2px 6px; min-height:20px; background:none; text-decoration:underline }
+.open-desk .desk-example,.desk-nudge button,.desk-foot button {
+  border:none; min-height:28px; padding:2px; border-radius:0; background:transparent; font-weight:400;
+}
+.open-desk .desk-example:hover:enabled,.desk-nudge button:hover:enabled,.desk-foot button:hover:enabled { background:transparent; color:#a6311b }
+.open-desk:not(.desk-open) .desk-prompt:not(:has(.desk-composer:focus-within)) .desk-example,
+.desk-prompt:has(.dialog-reply,.notice) .desk-nudge { display:none }
+.open-desk:not(.desk-open) .desk-prompt:has(.desk-nudge):not(:has(.dialog-reply,.notice)) .desk-example {top:calc(100% + 48px)}
+.desk-nudge { margin-top:15px }
+.desk-nudge button { display:block; width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; text-decoration:underline; text-decoration-color:#c4c0b8; text-underline-offset:4px }
+.open-desk .desk-foot { position:absolute; bottom:2.5%; left:0; right:0; text-align:center; pointer-events:none }
+.open-desk .desk-foot button { font-size:13px; color:#686660; pointer-events:auto }
+.open-desk .dialog-reply,.open-desk .desk-prompt .notice {
+  max-height:min(26dvh,200px);overflow:auto;scrollbar-width:thin; font-size:15px;
+  margin:0 auto 14px; padding:3px 0; border:0; line-height:1.6;
+}
+.open-desk .dialog-choices { max-height:none }
+.open-desk .dialog-reply p { white-space:normal }
+.open-desk .daily-answer {color:var(--ink);line-height:1.8;overflow-wrap:anywhere}
+.open-desk .daily-answer p {color:inherit;white-space:pre-wrap}
+.open-desk .daily-history {display:flex;align-items:center;gap:5px 12px;flex-wrap:wrap;margin:0 0 10px;font-size:13px;color:var(--muted)}
+.daily-history label {display:flex;align-items:center;gap:6px;cursor:pointer}
+.daily-history button.quiet {margin-left:auto;min-height:26px;padding:0;font-size:13px}
+.daily-history details[open] {width:100%;max-height:15dvh;overflow:auto;padding:5px 9px;background:white}
+.daily-history summary {font-weight:500;cursor:pointer}
+.daily-history p {white-space:pre-wrap;overflow-wrap:anywhere;margin:3px 0 7px}
+.desk-prompt:has(.daily-history) .desk-nudge {display:none}
+.open-desk .dialog-calendar { display:flex; align-items:center; gap:20px; justify-content:space-between }
+.open-desk .dialog-calendar button { color:#b33b23; padding-inline:0; font-size:14px }
+.open-desk.desk-open .desk-prompt {
+  grid-row:3; position:relative; top:auto; left:auto; transform:none; margin:30px auto 40px; width:min(86%,650px);
+}
+.desk-open .desk-prompt .desk-composer { width:min(100%,535px);margin-inline:auto;gap:10px;padding-bottom:5px }
+.open-desk.desk-open .desk-prompt:has(.review-toggle) { margin:6px auto 10px }
+.desk-open .review-toggle { display:flex; margin:0 auto; color:var(--muted); font-size:14px }
+.desk-open .review-toggle[aria-expanded="true"] { margin-bottom:8px }
+.desk-open .desk-prompt .desk-composer textarea { font-size:18px; max-height:60px }
+.desk-open .desk-prompt textarea::placeholder { color:#747471 }
+.desk-open .desk-prompt .companion { width:45px; top:10px }
+.desk-open .desk-prompt .desk-submit:disabled { color:#73716c }
+.desk-open .desk-prompt .desk-submit svg { width:23px;height:23px }
+.desk-open .dialog-reply,.desk-open .desk-prompt .notice { max-height:min(16dvh,125px);margin-bottom:9px }
+.desk-open .desk-prompt:has(.desk-send span:not(:empty)) { margin-bottom:50px }
+.open-desk.desk-study {padding-bottom:28px}
+.open-desk.desk-study .page-prep { padding:0; overflow:hidden }
+.desk-notebook { height:100%;min-height:0 }
+.desk-notebook .prep.prep-detail[open] {
+  position:relative; inset:auto; height:100%; width:100%; max-height:100%; margin:0; padding:0;
+  --detail-edge:clamp(12px,1.8vw,26px); --detail-gap:clamp(14px,2vw,30px);
+}
+.desk-notebook .prep-header > div { min-height:43px; padding-block:3px }
+.desk-notebook .entry-summary,.desk-notebook .entry-conversation { padding-top:16px }
+.desk-notebook .entry-summary h1 { font-size:23px }
+.open-desk .desk-files:has(.work-panel[open]) .work-panel {
+  position:absolute; inset:var(--head) 0 0; margin:0; width:100%; height:auto; max-height:100%;
+  box-shadow:none; overflow:auto; z-index:6; border-radius:0 0 8px 8px
+}
+.open-desk .library:has(.work-panel[open]) > :not(.work-panel) { visibility:hidden }
+.open-desk .desk-page:has(.desk-files .work-panel[open]) { overflow:hidden }
+@media(max-height:720px) {
+  .open-desk { --head:41px; --gap:9px; padding-bottom:12px }
+  .open-desk.desk-open .desk-prompt { margin-top:20px; margin-bottom:34px }
+  .open-desk.desk-open .desk-prompt:has(.desk-send span:not(:empty)) {margin-bottom:47px}
+  .open-desk .desk-header { min-height:38px; height:40px }
+}
+@media(max-width:1000px) {
+  .open-desk {--above:135px;--side:clamp(13px,3vw,30px);--head:43px;--pad:16px;--gap:11px}
+  .open-desk .desk-header { min-height:39px; height:42px }
+  .desk-paper.paper-history,.desk-paper.paper-home { margin-top:-74px }
+  .desk-paper .paper-top { font-size:19px }
+  .paper-interviews:before,.paper-interviews:after { width:4px; height:16px; border-width:2px; top:-5px }
+  .paper-files:before { height:14px; top:-11px }
+  .paper-prep { border-left-width:9px }
+  .paper-prep:before {height:25px;width:14px;right:24%}
+}
+@media(max-width:760px) {
+  .open-desk {--pad:12px;--head:40px; padding-bottom:10px}
+  .open-desk .desk-brand { font-size:17px }
+  .open-desk .desk-tools {gap:0}
+  .open-desk .desk-header .desk-arrange {font-size:12px;gap:5px;margin-right:4px}
+  .open-desk .desk-composer {gap:9px}
+  .open-desk .desk-composer textarea { font-size:clamp(19px,5.7vw,27px) }
+  .open-desk .desk-composer textarea:not(:placeholder-shown) { font-size:17px }
+  .open-desk .companion {width:44px}
+  .open-desk .desk-submit {width:30px}
+  .open-desk .desk-send {text-align:left}
+  .open-desk.desk-open .desk-prompt {margin-top:25px; margin-bottom:40px}
+  .open-desk.desk-open .desk-prompt:has(.desk-send span:not(:empty)) {margin-bottom:64px}
+  .desk-open .desk-prompt .desk-composer textarea {font-size:17px}
+  .open-desk .dialog-reply { font-size:14px }
+  .open-desk .dialog-calendar { gap:9px;align-items:start }
+  .open-desk .dialog-calendar button {max-width:34%;min-height:30px}
+  .open-desk .desk-page .desk-actions {gap:5px; flex-wrap:wrap}
+  .open-desk .desk-page .desk-actions button {font-size:13px; padding-inline:8px}
+  .open-desk .desk-page .desk-heading {gap:6px}
+  .desk-notebook .prep.prep-detail[open] {overflow-y:auto}
+  .desk-notebook .entry-conversation {height:calc(100dvh - 230px)}
+}
+@media(max-height:495px) {
+  .open-desk {--above:42px;--side:12px;--gap:6px;--head:34px}
+  .open-desk .desk-stationery[data-mini=true] {display:none}
+  .open-desk .desk-paper {margin-top:0}
+  .open-desk.desk-open .desk-prompt {margin:17px auto 0}
+  .desk-open .desk-prompt .desk-example {display:none}
+  .desk-open .desk-prompt:has(.desk-send span:not(:empty)) {margin-bottom:46px}
+}

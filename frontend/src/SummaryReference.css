@@ -1,0 +1,41 @@
+.prep-consent:has(.summary-range) .prep-consent-body {
+  max-height:min(55dvh,546px); scrollbar-width:thin;
+}
+.summary-range { font-size:14px; color:var(--ink); line-height:1.55 }
+.summary-range button.quiet { color:var(--green); padding:4px; min-height:30px; font-size:13px }
+.summary-range .sr-toggle {
+  display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; text-align:left;
+  width:100%; gap:4px 12px; padding:9px 0; line-height:1.6;
+}
+.sr-toggle strong { font-size:14px; font-weight:550; min-width:0 }
+.sr-toggle span { display:flex; align-items:center; gap:3px; white-space:nowrap }
+.sr-toggle[aria-expanded=true] svg { transform:rotate(180deg) }
+.summary-range [role=alert] { color:var(--amber); padding-bottom:6px }
+.sr-options { border-block:1px solid var(--line); padding-block:7px }
+.sr-menu, .sr-actions, .sr-filter { display:flex; align-items:center; flex-wrap:wrap; gap:3px 8px }
+.sr-menu .sr-reset { margin-left:auto }
+.sr-menu button.quiet[aria-pressed] { padding:4px 10px; color:var(--muted); border-radius:6px }
+.sr-menu button.quiet[aria-pressed=true] { background:var(--pale); color:var(--green); font-weight:600 }
+.sr-filter { margin-top:7px }
+.sr-filter > :is(input,.picker) { flex:1 1 150px; width:100%; min-width:0 }
+.sr-filter > input {
+  height:38px; padding:4px 8px; border-radius:7px;
+  background:var(--surface); border:1px solid var(--line); color:inherit; font:inherit; text-overflow:ellipsis;
+}
+.sr-actions { color:var(--muted); font-size:13px; margin:4px 0 }
+.sr-actions span { flex:1 0 240px; max-width:100% }
+.sr-lines { max-height:min(24dvh,245px); overflow:auto; scrollbar-width:thin; overscroll-behavior:contain }
+.sr-line { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:4px; align-items:start; padding:8px 0 }
+.sr-line + .sr-line { border-top:1px solid var(--line) }
+.sr-line label { display:flex; gap:8px; cursor:pointer; align-items:flex-start; font-size:14px; font-weight:400 }
+.sr-line input { flex:none; margin:3px 0 0; accent-color:var(--green) }
+.sr-line small { display:block; font-size:13px; color:var(--muted); margin-bottom:3px }
+.sr-line mark { background:#f8e5bb; color:inherit }
+.sr-line details { grid-column:1/-1; margin-left:21px; font-size:13px }
+.sr-line summary { cursor:pointer; color:var(--green) }
+@media (max-width:620px) {
+  .sr-filter > input { font-size:16px }
+  .sr-line { gap:3px }
+  .sr-actions span { flex-basis:100% }
+  .summary-range button.quiet { min-height:34px }
+}

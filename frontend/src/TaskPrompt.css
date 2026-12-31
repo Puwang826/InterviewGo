@@ -1,0 +1,8 @@
+.task-prompt { min-width: 0; overflow-wrap: anywhere; }
+.task-prompt > small { display:block; margin-top: .5rem; color: var(--muted); }
+.task-confirm { background: #f4f8f6; padding: 16px; border-radius: 12px; text-align:left; color:#1e322f; font-size:14px; }
+.task-confirm p { margin: 7px 0; line-height:1.65; }
+.task-confirm summary { cursor:pointer; color:var(--green); }
+.task-range { max-height: min(35vh,360px); overflow:auto; padding: 6px 12px; margin:10px 0; background:white; border-radius:8px; }
+.task-range p, .task-range pre { white-space:pre-wrap; overflow-wrap:anywhere; font-size:13px; }
+.task-confirm .actions { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }

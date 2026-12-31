@@ -1,0 +1,184 @@
+:root {
+  font: 15px/1.6 "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #172d2a;
+  background: #f6f8f7;
+  --green: #076856;
+  --line: #dce5e1;
+  --muted: #586d69;
+  --pad: clamp(20px, 2.8vw, 32px);
+}
+
+* { box-sizing: border-box; }
+body, h1, h2, h3, p, ul, fieldset { margin: 0; }
+button, input { font: inherit; color: inherit; }
+button, a, h2, .brand, .badge, .choice { display: inline-flex; align-items: center; gap: 8px; }
+button, a { font-size: 14px; font-weight: 600; }
+button {
+  cursor: pointer;
+  min-height: 38px;
+  justify-content: center;
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 6px 14px;
+  border-radius: 9px;
+}
+button:hover:enabled, .choice:hover { background: #f0f6f3; border-color: #a1bcb3; }
+button:disabled { cursor: default; opacity: .5; }
+.primary { background: var(--green); color: #fff; border-color: transparent; }
+.primary:hover:enabled { background: #055242; border-color: transparent; }
+:focus-visible { outline: 3px solid #138370; outline-offset: 3px; }
+svg { flex: none; }
+a { color: var(--green); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.container { width: min(1024px, 92%); margin-inline: auto; }
+header { background: #fff; border-bottom: 1px solid var(--line); }
+.bar { display: flex; gap: 18px; align-items: center; padding-block: 17px; }
+.bar button { margin-left: auto; }
+.brand { font-size: 21px; font-weight: 700; letter-spacing: -.8px; }
+.environment { padding-left: 18px; border-left: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+
+main { padding-block: clamp(30px, 6vh, 64px); }
+h1 { font-size: clamp(28px, 3.5vw, 34px); line-height: 1.3; margin-bottom: 10px; }
+p { color: var(--muted); }
+.error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: #fff4e7;
+  color: #874018;
+  border: 1px solid #ecd3b3;
+  border-radius: 12px;
+  padding: 14px 20px;
+  margin-top: 22px;
+  overflow-wrap: anywhere;
+}
+.workspace, .guide {
+  display: grid;
+  grid-template-columns: minmax(0, 10fr) minmax(0, 11fr);
+  gap: 22px;
+  margin-top: 28px;
+}
+.panel {
+  display: flex;
+  flex-direction: column;
+  padding: var(--pad);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 4px 14px #183c3105, 0 1px 3px #183c3104;
+  overflow-wrap: anywhere;
+}
+.panel-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h2 { font-size: 18px; gap: 10px; }
+h2 svg { color: var(--green); width: 21px; height: 21px; }
+.panel-heading span { font-size: 14px; color: var(--muted); }
+.panel-heading .completed, .panel-heading b { color: var(--green); }
+.panel-heading .conflict, .panel-heading .waiting { color: #945712; }
+
+.prompt {
+  position: relative;
+  overflow: hidden;
+  margin-block: 23px 18px;
+  padding: 16px 20px;
+  color: #0b5446;
+  border-radius: 12px;
+  background: #e5f4ed;
+}
+.prompt::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -32px;
+  width: 98px;
+  height: 98px;
+  border: 1px solid #98cbbd;
+  border-radius: 50%;
+  box-shadow: 0 0 0 13px #e5f4ed, 0 0 0 14px #b5dbd0, 0 0 0 27px #e5f4ed, 0 0 0 28px #cee8de;
+}
+.prompt span { font-size: 13px; }
+.prompt strong { display: block; font-size: 21px; margin-top: 1px; }
+.task p { font-size: 14px; line-height: 1.8; margin-bottom: 24px; }
+.task form { margin-top: auto; }
+.task form p { margin: 6px 0; }
+.task .primary { width: 100%; min-height: 44px; margin-top: auto; }
+fieldset { border: 0; padding: 0; min-width: 0; margin-bottom: 18px; }
+legend { padding: 0; font-weight: 600; }
+.choice {
+  display: flex;
+  cursor: pointer;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 11px 14px;
+  margin-top: 9px;
+}
+.choice:has(:disabled) { cursor: default; }
+.choice:has(:checked) { border-color: var(--green); background: #eef9f4; }
+.choice small { flex: none; margin-left: auto; color: var(--green); }
+input[type="radio"] { width: 17px; height: 17px; margin: 0 3px 0 0; flex: none; accent-color: var(--green); }
+
+ul { list-style: none; padding: 0; margin-block: 16px 22px; }
+li { border-bottom: 1px solid #e8eeeb; padding-block: 21px; }
+.record { display: flex; align-items: center; gap: 14px; }
+.title { flex: 1; min-width: 0; font-size: 17px; }
+.title small { display: block; color: var(--muted); margin-top: 4px; font-size: 13px; }
+.title small span { margin: 0 4px; }
+.badge {
+  border-radius: 20px;
+  padding: 4px 10px;
+  gap: 6px;
+  color: var(--muted);
+  background: #f1f4f3;
+  font-size: 13px;
+}
+.badge::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.submitted { background: #e5f4ed; color: var(--green); }
+.edit { gap: 6px; padding-inline: 8px; border-color: transparent; color: var(--green); }
+.edit svg, a svg { width: 16px; }
+.rename { display: flex; gap: 8px; margin-top: 16px; }
+.rename input { min-width: 0; flex: 1; padding: 7px 10px; border: 1px solid #a1bcb3; border-radius: 8px; }
+.records a { align-self: flex-start; margin-top: auto; padding-block: 8px; }
+.guide { margin-block: 34px; font-size: 14px; }
+.guide > div { padding-inline: var(--pad); }
+h3 { font-size: 15px; margin-bottom: 6px; }
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 20px;
+  padding-block: 16px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+footer span:last-child:not(:nth-child(2)) { margin-left: auto; }
+
+@media (max-width: 800px) {
+  .container { width: min(92%, 580px); }
+  .workspace, .guide { grid-template-columns: minmax(0, 1fr); }
+  .guide > div { padding-inline: 4px; }
+  footer span:last-child:not(:nth-child(2)) { width: 100%; }
+}
+@media (max-width: 480px) {
+  .bar { gap: 10px; }
+  .environment { padding-left: 10px; }
+  .brand { font-size: 18px; }
+  .bar button, .edit { padding-inline: 6px; gap: 4px; }
+  .record { gap: 6px; }
+  .badge { padding-inline: 7px; }
+  .rename { flex-wrap: wrap; }
+  .rename input { flex-basis: 100%; }
+  .rename button { flex: 1; }
+}
+@media (max-width: 350px) {
+  .environment { display: none; }
+}

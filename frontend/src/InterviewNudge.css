@@ -1,0 +1,19 @@
+.desk-nudge.desk-upcoming { display:flex; justify-content:center; align-items:center; gap:12px; }
+.desk-nudge.desk-upcoming > button + button {
+  width:auto; flex:none; color:var(--muted); font-size:13px; padding-left:12px;
+  border-left:1px solid var(--line); text-decoration:none;
+}
+.open-desk button.upcoming-link {
+  display:flex; align-items:center; width:auto; min-width:0; max-width:100%; gap:7px;
+  border:none; padding:3px 0; background:transparent; font-size:14px; text-decoration:none; font-weight:400;
+}
+.upcoming-link time { flex:none; color:#a6311b; font-variant-numeric:tabular-nums }
+.upcoming-link > span,.upcoming-link b { min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis }
+.upcoming-link b { display:flex; align-items:center; gap:3px; flex-shrink:0; max-width:42%; font-weight:550 }
+.open-desk .upcoming-link:hover:enabled { color:#a6311b; background:none }
+.plan-upcoming { padding-bottom:9px; margin-bottom:10px; border-bottom:1px solid var(--line) }
+@media (max-width:520px) {
+  .desk-nudge.desk-upcoming { gap:6px }
+  .desk-nudge.desk-upcoming > button + button { padding-left:8px }
+  .open-desk button.upcoming-link { font-size:13px; gap:5px }
+}

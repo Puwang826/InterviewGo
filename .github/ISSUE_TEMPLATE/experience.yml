@@ -1,0 +1,16 @@
+name: 使用体验与故障
+description: 反馈安装或使用时遇到的问题，也欢迎分享喜欢的细节和改进建议。
+title: "【体验】"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里的反馈会公开。请隐去个人信息，不要贴简历、完整日志或密钥。安全漏洞请勿公开提交。
+  - type: textarea
+    id: feedback
+    attributes:
+      label: 你想做什么，哪一步顺手或卡住了？
+      description: 用几句话说说当时的情况。遇到故障时，可以补充系统、应用版本、报错大意和你希望看到的结果。
+      placeholder: 导入投递表后，我想接着添加简历，没找到从哪里继续。
+    validations:
+      required: true

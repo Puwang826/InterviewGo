@@ -1,0 +1,118 @@
+import { readFile } from "node:fs/promises";
+import { resolve } from "node:path";
+import { expect, test } from "@playwright/test";
+
+test.use({ baseURL: "http://127.0.0.1:18308" });
+
+test("多套模型手动切换，Excel 只读预览、分批保存与旧表保护", async ({ page }, testInfo) => {
+  test.setTimeout(65000);
+  const button = (name: string) => page.getByRole("button", { name, exact: true });
+  const label = (name: string) => page.getByLabel(name, { exact: true });
+  const source = resolve("../docs/development/assets/d2-sample.xlsx");
+  const original = await readFile(source);
+  const shots = async (name: string) => {
+    await page.mouse.move(1, 1);
+    await page.evaluate(() => {
+      if (document.activeElement instanceof HTMLElement) document.activeElement.blur();
+      window.scrollTo(0,0);
+    });
+    await page.screenshot({path:testInfo.outputPath(name + ".png"),fullPage:true,animations:"disabled"});
+  };
+  const requests: string[] = [];
+  page.on("request", request => {
+    if (/\/api\/v1\/(settings\/test|intake|imports\/[^/]+\/(identify|suggest))/.test(request.url())) {
+      requests.push(request.url());
+    }
+  });
+  await page.goto("/");
+  await page.getByText("自定义",{exact:true}).click();
+  await label("接口地址").fill("http://127.0.0.1:11434/v1");
+  await label("模型名称").fill("local-chat");
+  await button("保存并进入").click();
+  await button("更多").click();
+  await button("模型设置").click();
+  await button("新增配置").click();
+  await page.getByText("自定义",{exact:true}).click();
+  await page.getByText("高级设置",{exact:true}).click();
+  await label("配置名称").fill("日常投递");
+  await label("接口地址").fill("http://127.0.0.1:11435/v1");
+  await label("模型名称").fill("local-assistant");
+  await button("保存配置").click();
+  await expect(button("切换使用")).toBeEnabled();
+  await expect(label("接口地址")).toHaveCount(0);
+  await expect(label("模型名称")).toHaveCount(0);
+  await expect(page.locator("#key")).toHaveCount(0);
+  await expect(page.locator(".profile-options button").first()).toContainText("使用中");
+  await shots("profiles");
+  await button("切换使用").click();
+  async function checkModel() {
+    const input = label("一句话记投递");
+    await input.fill("刚投了星舟的后端开发。");
+    await expect(page.locator(".composer")).toContainText("local-assistant");
+    await input.clear();
+  }
+  await checkModel();
+  await page.reload();
+  await checkModel();
+  await button("投递表").click();
+  await page.locator("#excel-file").setInputFiles(source);
+  await label("工作表").fill("秋招");
+  await page.getByRole("option", { name: "秋招", exact: true }).click();
+  await button("仅本机核对").click();
+  const table = page.getByRole("table", {name:"Excel 导入预览"});
+  await expect(table.locator("tbody tr")).toHaveCount(7);
+  await expect(label("选择第 9 行")).toBeDisabled();
+  await expect(button("保存所选")).toBeDisabled();
+  const initial = await page.request.get("/api/v1/workspace");
+  expect((await initial.json()).jobs).toEqual([]);
+  await page.locator(".import-mapping summary").click();
+  await expect(label("公司列")).toHaveAttribute("data-value", "A");
+  await label("状态列").click();
+  await page.locator('[role=option][data-value="B"]').click();
+  await expect(button("应用列映射")).toBeDisabled();
+  await label("状态列").click();
+  await page.locator('[role=option][data-value="C"]').click();
+  await button("应用列映射").click();
+  await expect(page.locator(".import-mapping")).not.toHaveAttribute("open", "");
+  await expect(table.locator("tbody tr")).toHaveCount(7);
+  const download = page.waitForEvent("download");
+  await page.getByRole("link",{name:"下载原件"}).click();
+  expect(await readFile(await (await download).path())).toEqual(original);
+  await label("选择第 3 行").check();
+  await label("选择第 4 行").check();
+  await label("选择第 5 行").check();
+  await shots("preview");
+  await button("保存所选").click();
+  await expect(page.getByText(/本次保存 3 行，新增已投 2 份/)).toBeVisible();
+  await button("返回工作台").click();
+  await expect(page.locator(".job-overview")).toContainText("已投递 2 个岗位，涉及 1 家公司");
+  await expect(page.getByText(/公司线索 · 1/)).toBeVisible();
+  await button("编辑 · 后端开发").click();
+  await label("岗位名称").fill("平台开发");
+  await button("保存修改").click();
+  await expect(button("编辑 · 平台开发")).toBeVisible();
+  await page.reload();
+  await button("继续核对").click();
+  await expect(table).toContainText("平台开发");
+  await label("全选可保存项").check();
+  await button("保存所选").click();
+  await expect(page.getByText(/本次保存 3 行，新增已投 1 份/)).toBeVisible();
+  await button("返回工作台").click();
+  await expect(page.locator(".job-overview")).toContainText("已投递 3 个岗位，涉及 2 家公司");
+  const jobs = page.getByRole("table", {name: "岗位清单"});
+  await expect(jobs.getByText("待投",{exact:true})).toBeVisible();
+  await expect(jobs.getByText("进度未知",{exact:true})).toBeVisible();
+  await expect(page.locator('a[href="https://jobs.example/1"]')).toHaveCount(1);
+  await shots("workspace");
+  await button("投递表").click();
+  await page.locator("#excel-file").setInputFiles({name:"改过文件名.xlsx",mimeType:"application/octet-stream",buffer:original});
+  await expect(page.getByText(/已保存的 6 行不会重复写入。还有 1 行待核对/)).toBeVisible();
+  await expect(table).toContainText("平台开发");
+  await expect(label("选择第 3 行")).toBeDisabled();
+  await expect(page.getByRole("button",{name:/已保存\s*6/})).toBeVisible();
+  await page.setViewportSize({width:390,height:844});
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+  await shots("mobile");
+  expect(requests).toEqual([]);
+  expect(await readFile(source)).toEqual(original);
+});

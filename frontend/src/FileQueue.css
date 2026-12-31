@@ -1,0 +1,60 @@
+.file-queue {
+  container-type: inline-size;
+  min-width: 0;
+  width: 100%;
+  max-width: 760px;
+  margin: 14px auto;
+  color: var(--ink);
+}
+.file-queue-head, .file-queue-actions, .file-queue-name, .file-queue-row label,
+.file-queue-saved, .file-queue-error {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.file-queue-head, .file-queue-actions, .file-queue-error { justify-content: space-between; }
+.file-queue-head, .file-queue-row label { font-size: 13px; color: var(--muted); }
+.file-queue-head [role=status] { min-width: 0; text-wrap: balance; }
+.file-queue-head [data-complete] { color: var(--green); font-weight: 600; }
+.file-queue-head .quiet, .file-queue-saved, .file-queue-name > svg { color: var(--green); }
+.file-queue .quiet { min-height: 34px; padding: 4px 6px; }
+.file-queue-list {
+  margin: 5px 0 13px;
+  max-height: min(38dvh, 320px);
+  overflow-y: auto;
+  border-block: 1px solid var(--line);
+  scrollbar-width: thin;
+  scrollbar-color: #bdc8be transparent;
+}
+.file-queue-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 6px 12px;
+  padding: 12px 6px;
+  font-size: 14px;
+}
+.file-queue-row + .file-queue-row { border-top: 1px dashed var(--line); }
+.file-queue-name, .file-queue-name > div { min-width: 0; }
+.file-queue-name strong { display: block; line-height: 1.45; font-weight: 550; }
+.file-queue-name small { display: block; font-size: 12px; }
+.file-queue-row label { font-weight: 400; white-space: nowrap; }
+.file-queue-row select {
+  font-size: 14px;
+  padding: 5px 8px;
+  min-height: 36px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+}
+.file-queue-saved { grid-column: 2 / -1; font-size: 13px; gap: 5px; }
+.file-queue-error { grid-column: 1 / -1; font-size: 13px; color: var(--amber); }
+.file-queue-error button.quiet { color: var(--green); }
+.file-queue-actions .primary { padding-inline: 20px; }
+@container (max-width: 440px) {
+  .file-queue-row { grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+  .file-queue-name, .file-queue-saved { grid-column: 1 / -1; }
+  .file-queue-row select { min-width: 0; flex: 1; font-size: 16px; }
+  .file-queue .file-queue-row .quiet { min-height: 38px; }
+}

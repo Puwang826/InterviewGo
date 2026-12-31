@@ -1,0 +1,40 @@
+.desk-coaching, .desk-coaching .coaching-field, .coaching-subject {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+.desk-coaching { line-height: 1.7; text-align: left; color: var(--ink) }
+.desk-coaching .coaching-field, .coaching-subject { gap: 5px }
+.desk-coaching :is(small, .coaching-note) { font-size: 13px; color: var(--muted); font-weight: 400 }
+.desk-coaching strong { font-size: 15px; font-weight: 600 }
+.desk-coaching :is(.coaching-goal p, .coaching-subject strong, .coaching-field p) {
+  white-space: pre-wrap; max-height: 16dvh; overflow: auto; scrollbar-width: thin;
+}
+.desk-coaching .coaching-goal p { color: var(--ink); font-size: 16px }
+.coaching-field label {
+  display: flex; align-items: center; gap: 8px; font-size: 14px;
+  padding-block: 4px; cursor: pointer;
+}
+.coaching-charge {
+  padding: 10px 14px; border-radius: 7px; background: var(--pale); overflow-wrap: anywhere;
+}
+.desk-coaching .coaching-charge strong { color: var(--green); font-size: 14px }
+.desk-coaching .coaching-charge p { color: #474f5b; font-size: 13px; margin-top: 3px }
+.desk-coaching .coaching-warning, .desk-coaching [role="alert"] { color: #904420 }
+.desk-coaching [role="alert"] button { padding: 3px 6px; min-height: 28px; color: var(--green) }
+.desk-coaching .coaching-evidence { margin: 0 }
+.coaching-evidence > div { padding: 5px 12px; border-left: 2px solid #b2c3d9 }
+.coaching-evidence > div + div { margin-top: 10px }
+.desk-coaching .coaching-evidence p { color: var(--ink); white-space: pre-wrap; margin: 2px 0 }
+.coaching-reply { padding-top: 12px; border-top: 1px solid var(--line); line-height: 1.8 }
+.coaching-actions {
+  display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 8px;
+  position: sticky; bottom: 0; background: var(--surface); padding: 8px 0; margin-bottom: -8px;
+}
+.coaching-actions button { border-radius: 7px }
+.coaching-actions button.quiet { color: var(--green); margin-right: auto; padding-inline: 2px }
+@media (max-width: 440px) {
+  .desk-coaching { gap: 12px }
+  .coaching-actions { gap: 6px }
+  .coaching-actions button { padding: 6px 9px }
+}

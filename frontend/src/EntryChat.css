@@ -1,0 +1,81 @@
+.entry-chat {
+  display:flex; flex-direction:column; flex:1; min-height:0; min-width:0;
+}
+.entry-checking {
+  position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%);
+}
+.entry-chat-empty {
+  display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:0;
+  padding:8px 0 7%; flex:1; text-align:center; overflow:auto;
+}
+.entry-chat-empty h3 { margin:20px 0 9px; font-weight:600; font-size:22px; letter-spacing:.01em }
+.prep .entry-thread {
+  flex:1; min-height:0; max-height:none; padding:14px 8px 9px 0; margin:0; border:0;
+  overflow:auto; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:#c0cbbf transparent;
+}
+.entry-thread .prep-message-text { font-size:15px; line-height:1.82; min-width:0; max-width:100% }
+.entry-thread .prep-message.assistant .prep-message-text { margin:0 18px 0 0 }
+.entry-thread .prep-message.user .prep-message-text { padding:10px 16px; border-radius:13px 3px 13px 13px }
+.entry-thread .prep-speaker { font-size:13px; gap:8px; margin-bottom:6px }
+.entry-thread .message-companion { width:30px; height:22px; color:#3b3831 }
+.entry-old-source { color:var(--amber); font-size:13px; margin-bottom:4px; line-height:1.6 }
+.entry-thread .prep-speaker time { visibility:hidden; color:var(--muted); font-variant-numeric:tabular-nums }
+.entry-thread article:is(:hover,:focus-within) time { visibility:visible }
+.entry-divider {
+  display:flex; gap:14px; align-items:center; margin:24px 0 18px; color:var(--muted); font-size:13px;
+}
+.entry-divider::before, .entry-divider::after { content:""; background:var(--line); flex:1; height:1px }
+.entry-thread .user .prep-speaker { color:var(--muted) }
+.entry-thread .prep-message.user > button { min-height:26px; font-size:13px; padding:1px 0; color:var(--muted); font-weight:450 }
+.entry-thread .prep-message + .prep-message { margin-top:20px }
+.entry-compose {
+  margin:17px 1px 3px; padding:14px 15px 13px 17px; border:1px solid #cdd6c9; border-radius:17px;
+  background:var(--surface); box-shadow:0 4px 12px #25371908; flex:none;
+}
+.entry-compose:focus-within { border-color:var(--green); box-shadow:0 0 0 3px #1e674611 }
+.entry-linked {
+  display:flex; gap:6px; align-items:center; color:var(--muted); font-size:13px;
+  border-bottom:1px solid var(--line); margin-bottom:8px; padding-bottom:5px;
+}
+.entry-linked strong { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:500; color:var(--ink) }
+.entry-linked > :not(strong) { flex:none }
+.entry-linked button:first-of-type { margin-left:auto; color:var(--green); font-weight:600 }
+.entry-input { display:flex; align-items:flex-end; gap:12px; min-width:0 }
+.entry-input-actions { display:grid; flex:none; gap:3px; justify-items:end }
+.prep .entry-handoff { margin-bottom:9px; font-size:14px; }
+.prep .entry-handoff p { max-height:12dvh; overflow:auto; white-space:pre-wrap; }
+.prep .entry-input textarea {
+  display:block; flex:1; min-width:0; border:none; border-radius:0; padding:2px 0; min-height:60px;
+  font-size:15px; line-height:1.7; background:transparent; box-shadow:none; outline:none;
+  resize:vertical; max-height:25dvh;
+}
+.prep .entry-input button { flex:none; min-height:38px; padding:7px 15px; gap:6px; border-radius:11px }
+.entry-controls {
+  display:flex; gap:0 16px; align-items:baseline; flex-wrap:wrap;
+  max-height:40dvh; overflow:auto; scrollbar-width:thin;
+}
+.entry-controls > :is(.prep-reference,.entry-reviews) { flex:0 1 auto; }
+.entry-controls > details[open] { flex-basis:100%; }
+.entry-controls > p { flex:1; min-width:min(100%,145px) }
+.entry-scope, .entry-controls > p { margin-top:7px; color:var(--muted) }
+.prep .entry-scope > summary, .prep .entry-more > summary, .prep .entry-compose p {
+  font-size:13px; font-weight:400; padding:0; color:var(--muted);
+}
+.prep .entry-scope summary, .prep .entry-more summary { cursor:pointer }
+.prep .entry-scope[open],.prep .entry-more[open] { max-height:32dvh; overflow:auto }
+.prep .entry-scope > summary { color:var(--green) }
+.prep .entry-scope[open] > summary, .prep .entry-more[open] > summary { padding-bottom:8px }
+.prep .entry-compose p[role=alert] { color:#924219 }
+.prep .entry-more { margin:8px 2px 0; flex:none }
+.prep .entry-more p { margin:0 0 8px; color:var(--muted); font-size:14px }
+.prep .entry-more button.quiet, .prep .entry-compose button.quiet { min-height:28px; padding:3px 2px; font-size:13px }
+.entry-conversation:has(.entry-more[open],.entry-scope[open],.prep-reference[open],.entry-reviews[open]) .entry-focus { max-height:22% }
+.entry-conversation:has(.entry-scope[open]) .entry-input textarea { max-height:12dvh }
+@media(max-width:780px) {
+  .entry-compose { padding:12px; margin-top:12px }
+  .entry-input { gap:6px }
+  .prep .entry-input button { padding:6px 10px; font-size:14px }
+  .prep .entry-input textarea { font-size:16px }
+  .prep .entry-input button svg { display:none }
+  .entry-thread .prep-message.assistant .prep-message-text { margin-right:0 }
+}

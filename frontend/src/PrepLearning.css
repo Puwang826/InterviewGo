@@ -1,0 +1,15 @@
+.prep-learning .learning-actions {
+  display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; margin:8px 0;
+}
+.prep .prep-learning .learning-actions input {
+  flex:1 1 240px; min-width:0; margin:0; padding:7px 9px; font-size:14px;
+}
+.prep .prep-learning button { min-height:34px; font-size:14px; padding:5px 10px }
+.prep .prep-learning .quiet { min-height:28px; color:var(--green); font-size:13px; padding:2px 4px }
+.prep-learning .learning-result {
+  margin-block:8px; background:var(--surface); border-radius:8px; padding:10px 12px;
+}
+.prep-learning .learning-result p { white-space:pre-wrap; line-height:1.7 }
+.prep .prep-learning > .prep-experiences { margin-top:7px; padding:0 }
+.prep-learning .prep-citation { margin:6px 0; line-height:1.6 }
+.prep-learning > .prep-memory > details[open] + .prep-buttons { grid-column:1/-1 }

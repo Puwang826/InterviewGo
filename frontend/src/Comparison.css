@@ -1,0 +1,148 @@
+.comparison,
+.comparison .compare-fields,
+.compare-findings,
+.compare-scope {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.comparison { padding: 4px 0 12px; }
+.comparison h3 { font-size: 18px; }
+.comparison h3:focus { outline: none; }
+.comparison p { font-size: 14px; }
+.comparison p.hint { font-size: 13px; }
+.comparison p.hint svg { vertical-align: -2px; }
+.comparison label { font-weight: 600; font-size: 14px; display: block; }
+.comparison .picker { margin-top: 6px; }
+.comparison textarea, .comparison select {
+  font-weight: 400;
+  line-height: 1.55;
+  margin-top: 6px;
+}
+.comparison select {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  padding: 9px 12px;
+  background: #fff;
+  border-radius: 9px;
+  border: 1px solid #d2ddd7;
+  color: inherit;
+  font: inherit;
+  font-weight: 400;
+  text-overflow: ellipsis;
+}
+.comparison label.compare-toggle {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-weight: 400;
+  color: var(--muted);
+}
+.compare-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.comparison > button.quiet,
+.compare-scope > button { justify-self: start; }
+.compare-scope {
+  padding: 14px;
+  gap: 10px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.compare-scope details {
+  font-size: 14px;
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+.compare-scope details > div {
+  max-height: min(240px, 30vh);
+  overflow: auto;
+  background: #f6f8f7;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 6px;
+  white-space: pre-wrap;
+}
+.compare-permission {
+  background: var(--pale);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 14px;
+}
+.compare-permission p { margin-top: 4px; color: #37564c; }
+.comparison .compare-permission details { margin: 6px 0 0; border: 0; }
+.comparison .compare-permission summary { padding: 2px 0; font-size: 13px; font-weight: 500; }
+.compare-findings section {
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.compare-findings .compare-kind {
+  display: inline-block;
+  font-size: 13px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  color: #48636f;
+  background: #eef3f6;
+  margin: 0;
+}
+.compare-kind.match { background: var(--pale); color: var(--green); }
+.compare-kind.conflict { background: #fff1e4; color: #883c16; }
+.compare-findings article { margin-top: 10px; }
+.compare-findings article + article { padding-top: 12px; border-top: 1px solid var(--line); }
+.compare-findings dl {
+  display: grid;
+  grid-template-columns: 2.4em minmax(0, 1fr);
+  gap: 5px 8px;
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+.compare-findings dt { font-weight: 600; }
+.compare-findings dd { margin: 0; white-space: pre-wrap; }
+.comparison .compare-handoff-open {
+  color: var(--green);
+  background: var(--pale);
+  border-color: #badccd;
+}
+.compare-handoff,
+.compare-handoff .handoff-fields,
+.handoff-draft {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+.compare-handoff {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.comparison label.handoff-pair {
+  display: flex;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  font-weight: 400;
+  cursor: pointer;
+}
+.comparison label.handoff-pair:has(:checked) { border-color: var(--green); background: var(--pale); }
+.handoff-pair input[type="checkbox"] { margin-top: 4px; }
+.handoff-pair b { display: block; font-size: 12px; color: var(--green); }
+.handoff-pair b + b { margin-top: 6px; }
+.handoff-summary {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #f6f8f7;
+  font-size: 13px;
+}
+.handoff-summary p { white-space: pre-wrap; }
+.handoff-summary p + strong { display: block; margin-top: 10px; }
+.handoff-draft { padding: 12px; border: 1px solid var(--line); border-radius: 12px; }
+.handoff-draft button { justify-self: end; color: var(--green); }
+.compare-handoff .quiet { justify-self: start; }

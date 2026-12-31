@@ -1,0 +1,26 @@
+.prep .prep-learning .auto-learning { margin: 6px 0; overflow-wrap: anywhere }
+.prep .prep-learning .auto-learning > summary { color: var(--green); font-size: 14px }
+.auto-learning > summary span { color: var(--muted); font-size: 13px; font-weight: 400 }
+.auto-learning-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+  margin: 6px 0 10px;
+  padding: 10px 12px;
+  border-left: 3px solid #9aafc9;
+  background: var(--surface);
+  border-radius: 0 8px 8px 0;
+}
+.auto-learning-body > button { justify-self: start }
+.prep .auto-learning-body p:first-child { color: var(--ink) }
+.prep .auto-learning [role="alert"] { color: #984127; margin-top: 6px }
+.auto-learning-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 12px }
+.prep .auto-learning-controls label { font-size: 13px; flex: 1 1 110px }
+.prep .auto-learning-controls input[type="number"] {
+  width: 100%;
+  min-width: 0;
+  padding: 5px 9px;
+  margin: 3px 0 0;
+  font-size: 15px;
+  font-weight: 400;
+}

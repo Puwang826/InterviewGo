@@ -1,0 +1,270 @@
+.desk-stationery {
+  --contact: 0 2px 3px #574a3815, 0 7px 12px -3px #574a381a;
+  --edge: 0 1px 2px #6044201c;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  outline: none;
+  color: #2b2a28;
+}
+.desk-stationery .artifact,
+.desk-stationery .artifact:enabled:hover {
+  position: absolute;
+  display: block;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: none;
+  line-height: 1.3;
+  font-size: 16px;
+  font-weight: 400;
+  white-space: nowrap;
+  touch-action: manipulation;
+  pointer-events: auto;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.desk-stationery .artifact * { pointer-events: none; }
+.desk-stationery .artifact:focus-visible { outline: 3px solid #69665e; outline-offset: 10px; }
+.desk-stationery [data-item="jobs"] { width: 234px; height: 177px; --angle: -5deg; }
+.desk-stationery [data-item="calendar"] { width: 212px; height: 188px; --angle: 4deg; }
+.desk-stationery [data-item="files"] { width: 248px; height: 172px; --angle: 4deg; }
+.desk-stationery [data-item="book"] { width: 190px; height: 210px; --angle: -5deg; }
+.desk-stationery .paper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: block;
+  transform: rotate(var(--angle));
+  text-align: left;
+}
+.desk-stationery .paper b { font-size: 21px; font-weight: 600; letter-spacing: .01em; }
+.desk-stationery :is(.paper-stack, .order-paper, .almanac, .filecase, .journal, .book-cover),
+.desk-stationery .paper-stack::before,
+.desk-stationery .paper-stack::after { position: absolute; inset: 0; display: block; border-radius: 3px; }
+.desk-stationery :is(.jobline, .caltime, .resume-leaf, .book-topic) > span,
+.desk-stationery .book-topic small {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 投递单 */
+.desk-stationery .paper-stack::before,
+.desk-stationery .paper-stack::after { content: ""; background: white; box-shadow: var(--edge), var(--contact); }
+.desk-stationery .paper-stack::before { transform: translate(1px,2px) rotate(10deg); background: #fefdfb; }
+.desk-stationery .paper-stack::after { transform: translate(1px,3px) rotate(4deg); box-shadow: var(--edge), 0 3px 4px #7f735226; }
+.desk-stationery .order-paper {
+  z-index: 1;
+  padding: 19px 24px;
+  background: white;
+  box-shadow: 0 1px 3px #58442c20, 0 2px 6px #7254390c;
+}
+.desk-stationery .clip { position: absolute; right: 32px; top: -13px; color: #5f7bc4; width: 26px; transform: rotate(10deg); }
+.desk-stationery .order-paper b { display: block; margin-bottom: 13px; }
+.desk-stationery .jobline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 7px;
+  height: 34px;
+  font-size: 16px;
+  border-top: 1px solid #ebeae5;
+}
+.desk-stationery .jobline span+span { flex: none; max-width: 44%; color: #777570; font-size: 14px; }
+.desk-stationery .jobline:first-of-type span+span { color: #4d659e; }
+
+/* 台历 */
+.desk-stationery .almanac { background: #ca4936; border-radius: 7px 7px 5px 5px; box-shadow: var(--contact); }
+.desk-stationery .almanac::before,
+.desk-stationery .almanac::after { content: ""; position: absolute; inset: 3px 1px 5px; background: #f2efe9; box-shadow: var(--edge); border-radius: 5px; }
+.desk-stationery .almanac::after { inset: 2px 1px 8px; background: #fdfbf6; }
+.desk-stationery .calpage {
+  display: flex;
+  position: absolute;
+  inset: 0 0 11px;
+  flex-direction: column;
+  border-radius: 5px 5px 4px 4px;
+  background: white;
+  box-shadow: 0 1px 3px #65452625;
+  z-index: 1;
+}
+.desk-stationery .calhead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 5px 5px 0 0;
+  background: #df573f;
+  color: white;
+  padding: 9px 19px 0;
+  height: 46px;
+  font-size: 16px;
+}
+.desk-stationery .calhead b { font-size: 17px; }
+.desk-stationery .binder { position: absolute; z-index: 2; top: -12px; left: 50px; width: 9px; height: 27px; background: #393732; border-radius: 8px; }
+.desk-stationery .binder::before { content: ""; position: absolute; inset: 2px 3px 4px; background: #ece9df; border-radius: 3px; }
+.desk-stationery .right-ring { left: auto; right: 50px; }
+.desk-stationery .caldate { display: flex; align-items: baseline; justify-content: center; gap: 12px; padding-top: 3px; line-height: 1.1; color: #837e76; }
+.desk-stationery .caldate strong { font: 600 76px/1.16 "Segoe UI", sans-serif; letter-spacing: -.055em; color: #302e2b; }
+.desk-stationery .caltime { display: flex; align-items: center; justify-content: center; padding: 1px 16px 0; gap: 10px; }
+.desk-stationery .caltime strong { font-size: 17px; color: #c44330; font-weight: 600; font-variant-numeric: tabular-nums; }
+.desk-stationery .caltime small { color: #b24735; }
+
+/* 资料夹 */
+.desk-stationery .filecase { isolation: isolate; box-shadow: 0 7px 10px -6px #574a383d; }
+.desk-stationery :is(.fileback, .filefront, .resume-leaf, .rear-leaf) { position: absolute; display: block; }
+.desk-stationery .fileback { inset: 16px 0 0; background: #efb859; border-radius: 7px; box-shadow: var(--contact); }
+.desk-stationery .fileback::before {
+  content: "";
+  position: absolute;
+  inset: -18px auto auto 0;
+  width: 100px;
+  height: 24px;
+  border-radius: 8px 6px 0 0;
+  background: #efb859;
+  clip-path: polygon(0 0,77% 0,100% 100%,0 100%);
+}
+.desk-stationery .rear-leaf { width: 87%; height: 77%; background: #fff4dd; top: 0; left: 7%; border-radius: 4px; transform: rotate(-6deg); box-shadow: var(--edge); }
+.desk-stationery .resume-leaf {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  width: 88%;
+  height: 78%;
+  left: 6%;
+  top: 5px;
+  background: white;
+  transform: rotate(-2deg);
+  border-radius: 4px;
+  box-shadow: var(--edge), 0 -1px 4px #6f501a0f;
+  padding: 16px 18px;
+  font-size: 16px;
+  color: #484139;
+}
+.desk-stationery .resume-leaf strong { color: #9e621b; font-size: 15px; font-weight: 600; }
+.desk-stationery .resume-leaf::after { content: ""; position: absolute; left: 18px; top: 49px; width: 56%; height: 3px; background: #eee9df; box-shadow: 0 9px #eee9df; }
+.desk-stationery .filefront {
+  inset: 58px 0 0;
+  background: #ffd684;
+  clip-path: polygon(0 7%,65% 7%,71% 0,100% 0,100% 100%,0 100%);
+  border-radius: 15px 7px 9px 9px;
+  box-shadow: inset 0 -2px #f2c06e;
+}
+.desk-stationery .filefront b { display: inline-block; margin: 34px 0 0 22px; padding: 5px 14px 6px; border-radius: 3px; background: #fff6da; color: #5b401b; font-size: 20px; }
+.desk-stationery .filefront::after { content: ""; position: absolute; inset: auto 12px 10px; height: 1px; background: #cf92363d; }
+
+/* 备面笔记 */
+.desk-stationery .journal { background: #7b93c5; border-radius: 6px 13px 12px 7px; box-shadow: var(--contact); }
+.desk-stationery .journal::before { content: ""; position: absolute; inset: 5px 2px 3px 5px; border-radius: 4px 9px 9px 5px; background: #fefdf9; box-shadow: inset 0 -2px #ebebe6; }
+.desk-stationery .book-cover {
+  bottom: 10px;
+  padding: 29px 0 0 34px;
+  border-radius: 6px 11px 10px 6px;
+  background: #b9ceee;
+  color: #263f66;
+  box-shadow: 0 2px 2px #2d405c22, inset 11px 0 #8da9d8, inset 12px 0 #d0dff0;
+}
+.desk-stationery .book-cover b { font-size: 22px; letter-spacing: .04em; }
+.desk-stationery .book-topic { display: block; position: absolute; bottom: 23px; left: 34px; right: 12px; font-size: 17px; letter-spacing: .012em; }
+.desk-stationery .book-topic small { font-size: 14px; color: #46618c; margin-bottom: 6px; }
+.desk-stationery .book-ribbon { position: absolute; right: 23px; bottom: -16px; width: 14px; height: 25px; background: #df6348; clip-path: polygon(0 0,100% 0,100% 100%,50% 76%,0 100%); }
+.desk-stationery .wave { display: block; margin-top: 12px; color: #5277b0; width: 58px; }
+
+/* 调整布局，鼠标拖动与键盘依次选两件使用相同的交换操作。 */
+.desk-stationery[data-arranging="true"] .artifact { cursor: grab; touch-action: none; }
+.desk-stationery[data-arranging="true"] .artifact::after {
+  content: "";
+  position: absolute;
+  inset: -22px -17px;
+  pointer-events: none;
+  border: 1.5px dashed #bdb7ad;
+  border-radius: 10px;
+}
+.desk-stationery .artifact:is([aria-pressed="true"], [data-over="true"])::after { border: 2px solid #6f6c65; }
+.desk-stationery .artifact[data-drag="true"] { z-index: 7; cursor: grabbing; }
+.desk-stationery[data-arranging="true"] .paper { transform: none; }
+.desk-stationery .layout-actions,
+.desk-stationery .layout-message {
+  position: absolute;
+  top: 50.7%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(88%, 304px);
+  text-align: center;
+  pointer-events: auto;
+  z-index: 2;
+}
+.desk-stationery .layout-message { top: calc(50% + 86px); font-size: 13px; color: #686865; pointer-events: none; }
+.desk-stationery .layout-actions h2 { font-size: 24px; font-weight: 600; }
+.desk-stationery .layout-actions p { font-size: 15px; color: #6b6b68; margin-top: 9px; }
+.desk-stationery .layout-size,
+.desk-stationery .layout-buttons { display: flex; align-items: center; color: #6b6b68; min-height: 41px; }
+.desk-stationery .layout-size { margin-top: 15px; justify-content: center; gap: 14px; font-size: 15px; }
+.desk-stationery .layout-buttons { margin-top: 25px; justify-content: space-between; }
+.desk-stationery .layout-actions button { font-weight: 500; background: transparent; border: 0; padding: 0; border-radius: 7px; }
+.desk-stationery .layout-actions button:hover { color: #111; }
+.desk-stationery .layout-size button { color: #2b2a28; border: 1px solid #d9d9d5; padding: 6px 13px; }
+.desk-stationery .layout-size button:hover { border-color: #969693; }
+.desk-stationery .layout-buttons button:last-child { color: white; background: #252524; padding: 7px 17px; }
+.desk-stationery .layout-buttons button:last-child:hover { background: #454544; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .desk-stationery .paper { transition: transform .2s ease-out, filter .2s; }
+  .desk-stationery[data-arranging="false"] .artifact:is(:enabled:hover, :focus-visible) .paper {
+    transform: rotate(0) translateY(-3px);
+    filter: drop-shadow(0 3px 3px #63543319);
+  }
+}
+@media (max-width: 750px) {
+  .desk-stationery :is(.order-paper, .book-cover, .filefront) b { font-size: 24px; }
+  .desk-stationery .jobline { font-size: 22px; }
+  .desk-stationery .jobline span+span { font-size: 20px; }
+  .desk-stationery .calhead b { font-size: 21px; }
+  .desk-stationery .calhead { font-size: 19px; }
+  .desk-stationery .caldate { font-size: 18px; }
+  .desk-stationery .caltime, .desk-stationery .caltime strong { font-size: 20px; }
+  .desk-stationery .resume-leaf, .desk-stationery .resume-leaf strong { font-size: 21px; }
+  .desk-stationery .book-topic { font-size: 21px; left: 29px; }
+  .desk-stationery .book-topic small { font-size: 20px; }
+  .desk-stationery .book-cover { padding: 25px 0 0 29px; }
+  .desk-stationery[data-arranging="true"] .artifact::after { inset: -20px -10px; }
+  .desk-stationery .layout-actions h2 { font-size: 20px; }
+  .desk-stationery .layout-actions p { font-size: 14px; }
+  .desk-stationery .layout-size { margin-top: 9px; }
+  .desk-stationery .layout-buttons { margin-top: 13px; }
+}
+@media (min-width: 751px) and (max-width: 1180px), (max-height: 675px) {
+  .desk-stationery .layout-actions :is(h2, p) { display: none; }
+  .desk-stationery .layout-size { margin-top: 0; }
+  .desk-stationery .layout-buttons { margin-top: 13px; }
+}
+@media (max-height: 525px) {
+  .desk-stationery .layout-buttons { margin-top: 5px; }
+  .desk-stationery .layout-message { top: calc(50% + 40px); }
+}
+
+/* 侧边与顶栏的缩略图保留同一份内容，单独加大文字。 */
+.desk-stationery[data-mini="true"] :is(.order-paper, .filefront, .book-cover) b { font-size: 27px; }
+.desk-stationery[data-mini="true"] .jobline { font-size: 22px; }
+.desk-stationery[data-mini="true"] .jobline span+span { font-size: 20px; }
+.desk-stationery[data-mini="true"] :is(.calhead b, .caltime, .caltime strong, .book-topic, .resume-leaf, .resume-leaf strong) { font-size: 22px; }
+.desk-stationery[data-mini="true"] :is(.book-topic small, .calhead) { font-size: 19px; }
+.desk-stationery[data-mini="true"] .book-topic { left: 30px; }
+.desk-stationery[data-mini="true"] .order-paper { padding: 16px 21px; }
+.desk-stationery[data-mini="true"] .order-paper b { margin-bottom: 6px; }
+@media (max-width: 1000px) {
+  .desk-stationery[data-mini="true"] :is([data-item="jobs"], [data-item="book"]) { --angle: -3deg; }
+  .desk-stationery[data-mini="true"] :is([data-item="calendar"], [data-item="files"]) { --angle: 3deg; }
+  .desk-stationery[data-mini="true"] :is(.order-paper, .filefront, .book-cover) b { font-size: 34px; }
+  .desk-stationery[data-mini="true"] .jobline { font-size: 26px; height: 33px; }
+  .desk-stationery[data-mini="true"] .jobline span+span { font-size: 23px; }
+  .desk-stationery[data-mini="true"] .calhead { font-size: 21px; padding: 9px 13px 0; }
+  .desk-stationery[data-mini="true"] .calhead b { font-size: 29px; }
+  .desk-stationery[data-mini="true"] :is(.caltime, .caltime strong, .resume-leaf, .resume-leaf strong, .book-topic) { font-size: 25px; }
+  .desk-stationery[data-mini="true"] .resume-leaf { padding: 12px; }
+  .desk-stationery[data-mini="true"] .book-cover { padding: 22px 0 0 27px; }
+  .desk-stationery[data-mini="true"] .book-topic { left: 25px; }
+  .desk-stationery[data-mini="true"] .book-topic small { font-size: 23px; }
+  .desk-stationery[data-mini="true"] .filefront b { margin-top: 30px; }
+}

@@ -1,0 +1,72 @@
+.desk-dialog { min-width:0; overflow-wrap:anywhere; }
+.desk-composer {
+  position:relative; border-radius:18px; border:1px solid #d6dbd0; background:var(--surface);
+  box-shadow:var(--shadow); padding:18px 19px 14px;
+}
+.desk-composer:focus-within {
+  border-color:#50896a; box-shadow:0 0 0 3px #41735419, var(--shadow);
+}
+.desk-composer textarea {
+  padding:0; outline:0; border:0; background:transparent; border-radius:0;
+  min-height:58px; font-size:16px; max-height:min(40vh,240px); field-sizing:content;
+  line-height:1.65; resize:none;
+}
+.desk-send { gap:6px 16px; flex-wrap:wrap; font-size:13px; color:var(--muted); }
+.desk-send span:empty { display:none; }
+.desk-send span:not(:empty) { flex:1 1 200px; line-height:1.5; }
+.desk-send .desk-submit {
+  border-radius:11px; padding:6px 13px; min-height:36px; margin-left:auto; font-size:14px;
+}
+.desk-send .desk-submit:disabled { opacity:1; background:#e5ede5; color:#537460; }
+.lookup-module { margin-bottom:26px; }
+.lookup-module .desk-composer {
+  display:grid; grid-template-columns:auto minmax(0,1fr) auto; gap:12px; align-items:center;
+  padding:8px 9px 8px 14px; border-radius:13px; box-shadow:none;
+  background:#f0f5ed; border-color:#dde7d9;
+}
+.lookup-speaker {
+  display:inline-flex; align-items:center; gap:7px; color:var(--green); font-size:14px;
+  font-weight:600; cursor:text; padding-right:13px; border-right:1px solid #c8d7c7;
+}
+.lookup-module .desk-composer:focus-within { background:var(--surface); border-color:#50896a; box-shadow:0 0 0 3px #41735419; }
+.lookup-module textarea { min-width:0; min-height:25px; font-size:15px; }
+.lookup-module textarea::placeholder { color:#647267; }
+.lookup-module .desk-send:has(span:not(:empty)) { grid-column:1 / -1; }
+.lookup-module .desk-submit:disabled { background:none; }
+.desk-dialog .notice { margin-top:10px; }
+@media (pointer:coarse) {
+  .lookup-module textarea { font-size:16px; }
+  .desk-send .desk-submit { min-height:42px; }
+}
+@media (max-width:520px) {
+  .lookup-module .desk-composer { gap:8px; padding:8px 8px 8px 10px; }
+  .lookup-speaker { border:none; padding:0; }
+  .lookup-speaker span, .lookup-module .desk-submit svg { display:none; }
+  .lookup-module .desk-submit { padding-inline:9px; }
+  .desk-composer { padding:14px; }
+  .desk-send span:not(:empty) { flex-basis:100%; }
+  .lookup-module { margin-bottom:18px; }
+}
+.dialog-reply {
+  min-inline-size:0; border:0; border-left:3px solid #97b59b;
+  padding:5px 0 5px 15px; margin:16px 0 0; font-size:14px; line-height:1.65;
+}
+.dialog-reply p { color:var(--ink); margin:3px 0; white-space:pre-wrap }
+.dialog-reply small, .dialog-follow span { display:block; font-size:13px; color:var(--muted) }
+.dialog-follow { display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-top:4px }
+.dialog-follow span { flex:1 1 180px }
+.dialog-access { display:flex; flex-wrap:wrap; align-items:baseline; gap:5px 14px }
+.dialog-access details { font-size:13px; color:var(--muted) }
+.dialog-access summary { cursor:pointer; color:var(--green) }
+.dialog-access :is(details[open],small,.dialog-follow) { flex-basis:100% }
+.dialog-access .quiet { margin-right:auto; padding-inline:3px }
+.dialog-access .dialog-follow button { font-size:14px; padding-inline:9px }
+.dialog-choices { display:grid; max-height:36vh; overflow:auto; margin-top:6px }
+.dialog-choices button {
+  border:0; background:transparent; border-radius:0; border-bottom:1px solid var(--line);
+  justify-content:space-between; padding:9px 2px; font-weight:500; text-align:left;
+  white-space:normal; line-height:1.5; overflow-wrap:anywhere;
+}
+.dialog-choices button small { font-weight:400 }
+.dialog-choices button span { min-width:0 }
+.dialog-choices button:hover { background:var(--pale) }

@@ -1,0 +1,26 @@
+# Local workspaces, credentials and runtime data
+.interviewgo*/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.log
+*.allow
+/data/
+/.verify/
+.tools/
+# Python and browser build outputs
+.venv/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+playwright-report/
+test-results/

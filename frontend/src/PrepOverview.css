@@ -1,0 +1,110 @@
+.prep-mats {
+  min-width:0;
+  overflow-wrap:anywhere;
+  font-size:14px;
+  line-height:1.7;
+}
+.pm-head, .pm-actions { display:flex; align-items:baseline; gap:3px 8px }
+.pm-head { flex-wrap:wrap }
+.pm-head > strong, .pm-head > h2 {
+  flex:1 1 100px;
+  min-width:0;
+  font-size:13px;
+  font-weight:550;
+  color:var(--green);
+}
+.prep-mats .pm-heading > h2 { font-size:17px; line-height:1.5; color:var(--ink) }
+.pm-heading h2 small {
+  margin-left:8px;
+  font-size:13px;
+  font-weight:450;
+  font-variant-numeric:tabular-nums;
+  color:var(--muted);
+}
+.prep-mats .pm-heading .quiet { color:var(--green) }
+.pm-head { margin-bottom:3px }
+.prep-mats button, .prep-mats a { gap:4px; min-height:30px; padding:4px 10px; font-size:13px }
+.prep-mats button.quiet, .prep-mats a { font-weight:500; padding:3px 2px }
+.prep-mats .quiet.pm-only { color:var(--green); font-weight:600 }
+.pm-match textarea { margin-top:8px; resize:vertical; font-size:14px; line-height:1.7 }
+.prep-mats .pm-jump {
+  display:flex; justify-content:space-between; min-width:0; gap:10px; text-align:left;
+}
+.pm-jump > span:last-child { flex:none; color:var(--green) }
+.pm-hit { display:block; font-size:14px; line-height:1.7; white-space:pre-wrap; overflow-wrap:anywhere }
+.pm-library .pm-hit { margin-top:5px; font-weight:400 }
+.pm-hit mark { background:#ffdf9b; color:var(--ink); border-radius:3px }
+.pm-match .pm-actions { margin-top:2px; gap:10px }
+.pm-match .pm-actions button:first-child { margin-right:auto }
+.prep-mats .import-link { max-width:100%; min-height:0; overflow-wrap:anywhere }
+.prep-mats .import-link span { white-space:normal; min-width:0 }
+.prep-mats .pm-row > small { display:block; font-size:12px }
+.pm-row { padding-block:6px }
+.pm-row.pm-linked-target { background:var(--pale); border-left:3px solid var(--green); padding:12px; scroll-margin-block:16px }
+.pm-row + .pm-row { border-top:1px solid var(--line) }
+.pm-all, .pm-library {
+  max-height:min(42dvh,385px);
+  overflow-y:auto;
+  padding-inline-end:5px;
+  scrollbar-width:thin;
+  scrollbar-color:var(--line) transparent;
+}
+.pm-excerpt {
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  max-height:min(24dvh,220px);
+  overflow-y:auto;
+  scrollbar-width:thin;
+}
+.pm-excerpt.pm-natural { max-height:none; overflow:visible }
+.prep-mats .pm-excerpt .quiet {
+  font-size:12px;
+  margin-inline-start:5px;
+  color:var(--green);
+  min-height:22px;
+  padding-block:0;
+  vertical-align:baseline;
+}
+.prep-mats .pm-toggle { color:var(--green); margin-top:2px }
+.pm-toggle[aria-expanded=true] svg { transform:rotate(180deg) }
+.prep-mats .pm-stale, .prep-mats [role=alert] { color:var(--amber); font-size:13px }
+.pm-form { display:grid; grid-template-columns:minmax(0,1fr); gap:8px; margin-block:8px }
+.pm-form textarea { font-size:14px; line-height:1.6; background:var(--surface) }
+.pm-form textarea[aria-readonly] { cursor:text }
+.pm-selected summary { color:var(--green); font-size:13px; cursor:pointer }
+.pm-selected-text { white-space:pre-wrap; overflow-wrap:anywhere; max-height:9em; overflow:auto;
+  margin-top:5px; border-left:2px solid var(--green); padding-left:10px; font-size:14px; line-height:1.65 }
+.prep-mats .pm-form p { font-size:13px }
+.pm-upload { display:flex; flex-wrap:wrap; align-items:center; gap:3px 10px }
+.pm-upload small { color:var(--muted); font-size:12px }
+.prep-mats .pm-upload button, .prep-mats .pm-origin { color:var(--green) }
+.pm-upload [role=alert] { width:100% }
+.pm-actions { justify-content:flex-end; flex-wrap:wrap; align-items:center; margin-top:4px }
+.pm-actions > small, .pm-actions > a { margin-right:auto; flex:1 1 125px; font-size:13px }
+.pm-search { position:relative; margin-block:4px }
+.pm-search svg { position:absolute; top:50%; transform:translateY(-50%); left:10px; color:var(--muted) }
+.prep-mats .pm-search input[type=search] {
+  font-size:14px;
+  line-height:1.5;
+  padding:7px 10px 7px 32px;
+  background:var(--surface);
+  border-color:var(--line);
+}
+.prep-mats .pm-library button {
+  width:100%;
+  padding:8px;
+  gap:14px;
+  justify-content:space-between;
+  color:var(--ink);
+  text-align:left;
+  font-size:14px;
+}
+.pm-library button small { display:block; margin-top:1px; font-size:12px }
+.pm-library button + button { margin-top:2px }
+.pm-library button svg { color:var(--muted) }
+@media(max-width:600px) {
+  .prep-mats .pm-head { gap:2px 5px }
+  .prep-mats button, .prep-mats a { min-height:34px }
+  .prep-mats .pm-heading > h2 { font-size:16px }
+  .prep-mats .pm-search input[type=search], .pm-form textarea, .pm-match textarea { font-size:16px }
+}

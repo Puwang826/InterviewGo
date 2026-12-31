@@ -1,0 +1,57 @@
+.calendar-chat,
+.calendar-compose {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+}
+
+.calendar-compose {
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+}
+
+.calendar-compose .task-prompt { display: contents; }
+.calendar-compose .task-prompt > button {
+  background: var(--green);
+  color: white;
+  border-color: transparent;
+  min-height: 42px;
+}
+.calendar-compose .task-prompt > button:hover:enabled { background: #004e41; color: white; }
+.calendar-compose:has(.task-confirm) input,
+.calendar-compose .task-prompt > :not(button) { grid-column: 1 / -1; min-width: 0; }
+.calendar-compose .task-confirm { padding: 10px 12px; font-size: 13px; }
+.calendar-compose .task-confirm p { margin: 3px 0; }
+.calendar-compose .task-confirm .actions { margin-top: 6px; }
+.calendar-compose .task-confirm button { min-height: 34px; padding: 5px 10px; }
+
+.calendar-followup, .calendar-remaining {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  font-size: 14px;
+}
+.calendar-followup { justify-content: space-between; }
+.calendar-chat:has(.task-confirm) .calendar-followup > button { display: none; }
+.calendar-followup > div { min-width: 0; }
+.calendar-followup small {
+  display: block;
+  white-space: pre-wrap;
+  max-height: 5em;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.calendar-followup p { color: inherit; }
+.calendar-remaining { flex-wrap: wrap; }
+.calendar-remaining button {
+  min-height: 32px;
+  padding: 4px 8px;
+  font-size: 13px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.calendar-chat > small { font-size: 12px; }

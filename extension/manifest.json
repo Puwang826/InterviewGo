@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "InterviewGo · 网申助手",
+  "version": "0.5.1",
+  "description": "在桌宠按需读取当前页的可见结构，经本人核对后由工作台使用模型识别岗位或申请表。",
+  "permissions": ["scripting", "storage"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "optional_host_permissions": ["https://*/*", "http://*/*"],
+  "action": { "default_title": "连接 InterviewGo 桌宠" },
+  "background": { "service_worker": "worker.js", "type": "module" },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self'; connect-src http://127.0.0.1:* ws://127.0.0.1:*; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+  }
+}

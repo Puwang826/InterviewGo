@@ -1,0 +1,26 @@
+.job-resume-hint {
+  color:var(--muted);
+  margin-top:-5px;
+  font-size:13px;
+  line-height:1.6;
+}
+.job-materials .panel-row h3 { margin-right:auto }
+.job-materials > button.inline-doc { text-align:left; min-width:0 }
+.job-reference-options {
+  width:100%;
+  max-height:min(37dvh,330px);
+  overflow-y:auto;
+  scrollbar-width:thin;
+}
+.job-reference-options > div {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:center;
+  gap:12px;
+  padding-block:8px;
+  font-size:14px;
+  line-height:1.6;
+}
+.job-reference-options > div + div { border-top:1px solid var(--line) }
+.job-reference-options small { display:block; font-size:13px; color:var(--muted) }
+.job-reference-options button { color:var(--green) }
